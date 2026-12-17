@@ -1,0 +1,2 @@
+# RESUME
+Leia MASTER-PROMPT.md, docs/engineering/00-index.md, 15-project-state.md, o último checkpoint e docs/engineering/space/00-index.md. Se ausentes, inicialize sem inventar estado. Confira Git, diff, manifesto do acervo, evidências e aprovações; marque resultados obsoletos quando revisão/ambiente mudar. Faça inventário incremental, compare alterações e reavalie candidatos afetados. Retome a próxima tarefa autorizada; finalize com duplo verde real, atualização documental e recibo Obsidian. Não faça reset de alterações locais.
