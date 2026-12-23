@@ -1,0 +1,17 @@
+# 16-skills-registry — Registro Canônico de Skills e Agentes
+
+- **Repositório:** `E:\GITHUB\NEEXUSSKIL-`
+- **Atualizado em:** 2026-12-23T10:13:48-03:00
+
+| ID | Nome | Tipo | Versão | Origem | Status | Aprovação |
+|---|---|---|---|---|---|---|
+| SKL-000 | `neexus-master` | Agente Master | `5.2.0` | `MASTER-PROMPT.md` | `ACTIVE` | Aprovado |
+| AGT-001 | `ux-architect` | Agente | `1.0.0` | `agents/ux-architect.md` | `ACTIVE` | Aprovado |
+| AGT-002 | `ui-finish-gate-reviewer` | Agente | `1.0.0` | `agents/ui-finish-gate-reviewer.md` | `ACTIVE` | Aprovado |
+| AGT-003 | `security-auditor` | Agente | `1.0.0` | `agents/security-auditor.md` | `ACTIVE` | Aprovado |
+| AGT-004 | `backend-architect` | Agente | `1.0.0` | `agents/backend-architect.md` | `ACTIVE` | Aprovado |
+| AGT-005 | `qa-double-green` | Agente | `1.0.0` | `agents/qa-double-green.md` | `ACTIVE` | Aprovado |
+| AGT-006 | `hostinger-deploy-specialist` | Agente | `1.0.0` | `agents/hostinger-deploy-specialist.md` | `ACTIVE` | Aprovado |
+| SKL-001 | `multi-tenant-mysql` | Skill | `1.0.0` | `skills/multi-tenant-mysql/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-002 | `theme-engine-5` | Skill | `1.0.0` | `skills/theme-engine-5/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-003 | `hostinger-first-deploy` | Skill | `1.0.0` | `skills/hostinger-first-deploy/SKILL.md` | `ACTIVE` | Aprovado |

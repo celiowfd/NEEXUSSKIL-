@@ -1,14 +1,11 @@
-# 15-project-state — Checkpoint Atual (F02 / G02)
+# 15-project-state — Checkpoint Atual (NEEXUS 5.2.0)
 
-- **Data:** 2026-12-16T16:48:19-03:00
-- **Produto:** Ubuntu Gestão V1.0 (`GucApp`)
-- **Repositório do Produto:** `E:\GITHUB\Space_CFWD` (`celiowfd/Space_CFWD`, `main` @ `be9a8e6bfad13aeb8376a1849542d82d6f09daee`)
-- **Duplo Verde Baseline (`E:\GITHUB\Space_CFWD`):**
-  - `V1` (Testes automatizados): `NOT_RUN` (sem suíte de testes configurada ainda; será criada na `F03`)
-  - `V2` (`typecheck`, `lint`, `build`): `PASS` (`tsc --noEmit`, `eslint .`, `next build` com Next.js 16.5.2 Turbopack)
-- **Gates:**
-  - `G00`: `PASS` | `G01`: `PASS`
-  - `G02`: `IN_PROGRESS` (domínio, dados, API, segurança e design system documentados; aguardando aprovação para `F03`)
-
-## Próximo Passo
-1. Aprovar `G02` para iniciar `F03` (Fundação: motor de 5 temas no `Space_CFWD`, autenticação OIDC/Auth.js, isolamento multi-tenant e testes negativos).
+- **Data:** 2026-12-23T10:13:48-03:00
+- **Repositório Motor:** `E:\GITHUB\NEEXUSSKIL-` (branch `main`)
+- **Escopo Definido:** Geração exclusiva de **skills e agentes** em `E:\GITHUB\NEEXUSSKIL-`.
+- **Entregas Concluídas:**
+  - 6 Agentes em `agents/`: `ux-architect`, `ui-finish-gate-reviewer`, `security-auditor`, `backend-architect`, `qa-double-green`, `hostinger-deploy-specialist`.
+  - 3 Skills em `skills/`: `multi-tenant-mysql`, `theme-engine-5`, `hostinger-first-deploy`.
+  - Registro atualizado em [16-skills-registry.md](16-skills-registry.md).
+- **Repositório Produto (referência):** `E:\GITHUB\Space_CFWD` (`F03` com Duplo Verde `V1`+`V2` `PASS`).
+- **Obsidian Vault:** `D:\CWFD\Obsidian\CFWD Obisidian\GucApp` (`SYNCED`).
