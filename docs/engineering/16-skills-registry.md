@@ -18,3 +18,6 @@
 | SKL-004 | `code-review-akita` | Skill | `1.0.0` | `skills/code-review-akita/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-005 | `playwright-e2e-wcag` | Skill | `1.0.0` | `skills/playwright-e2e-wcag/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-006 | `obsidian-circuit-sync` | Skill | `1.0.0` | `skills/obsidian-circuit-sync/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-007 | `shadcn-tailwind-ui` | Skill | `1.0.0` | `skills/shadcn-tailwind-ui/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-008 | `ux-states-and-a11y` | Skill | `1.0.0` | `skills/ux-states-and-a11y/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-009 | `motion-microinteractions` | Skill | `1.0.0` | `skills/motion-microinteractions/SKILL.md` | `ACTIVE` | Aprovado |
