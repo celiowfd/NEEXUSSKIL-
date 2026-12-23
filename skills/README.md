@@ -14,3 +14,5 @@
 | `SKL-010` | [auth-oidc-session](auth-oidc-session/SKILL.md) | P3 | OIDC/Auth.js server-side & cookies seguros |
 | `SKL-011` | [hybrid-billing-idempotency](hybrid-billing-idempotency/SKILL.md) | P3 | Cobrança híbrida & `idempotency_key` |
 | `SKL-012` | [lgpd-audit-trail](lgpd-audit-trail/SKILL.md) | P3 | LGPD, menores e `audit_logs` imutáveis |
+| `SKL-013` | [ci-cd-github-actions](ci-cd-github-actions/SKILL.md) | P4 | Pipeline CI/CD com Duplo Verde |
+| `SKL-014` | [docker-vps-h2](docker-vps-h2/SKILL.md) | P4 | Docker não-root para Hostinger VPS (`H2`) |

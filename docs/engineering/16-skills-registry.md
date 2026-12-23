@@ -24,3 +24,5 @@
 | SKL-010 | `auth-oidc-session` | Skill | `1.0.0` | `skills/auth-oidc-session/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-011 | `hybrid-billing-idempotency` | Skill | `1.0.0` | `skills/hybrid-billing-idempotency/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-012 | `lgpd-audit-trail` | Skill | `1.0.0` | `skills/lgpd-audit-trail/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-013 | `ci-cd-github-actions` | Skill | `1.0.0` | `skills/ci-cd-github-actions/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-014 | `docker-vps-h2` | Skill | `1.0.0` | `skills/docker-vps-h2/SKILL.md` | `ACTIVE` | Aprovado |
