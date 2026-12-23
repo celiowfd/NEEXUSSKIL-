@@ -5,7 +5,8 @@
 - **Escopo Definido:** Geração exclusiva de **skills e agentes** em `E:\GITHUB\NEEXUSSKIL-`.
 - **Entregas Concluídas:**
   - 6 Agentes em `agents/`: `ux-architect`, `ui-finish-gate-reviewer`, `security-auditor`, `backend-architect`, `qa-double-green`, `hostinger-deploy-specialist`.
-  - 3 Skills em `skills/`: `multi-tenant-mysql`, `theme-engine-5`, `hostinger-first-deploy`.
+  - 3 Skills P0 em `skills/`: `multi-tenant-mysql`, `theme-engine-5`, `hostinger-first-deploy`.
+  - 3 Skills P1 em `skills/`: `code-review-akita`, `playwright-e2e-wcag`, `obsidian-circuit-sync`.
   - Registro atualizado em [16-skills-registry.md](16-skills-registry.md).
 - **Repositório Produto (referência):** `E:\GITHUB\Space_CFWD` (`F03` com Duplo Verde `V1`+`V2` `PASS`).
 - **Obsidian Vault:** `D:\CWFD\Obsidian\CFWD Obisidian\GucApp` (`SYNCED`).
