@@ -21,3 +21,6 @@
 | SKL-007 | `shadcn-tailwind-ui` | Skill | `1.0.0` | `skills/shadcn-tailwind-ui/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-008 | `ux-states-and-a11y` | Skill | `1.0.0` | `skills/ux-states-and-a11y/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-009 | `motion-microinteractions` | Skill | `1.0.0` | `skills/motion-microinteractions/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-010 | `auth-oidc-session` | Skill | `1.0.0` | `skills/auth-oidc-session/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-011 | `hybrid-billing-idempotency` | Skill | `1.0.0` | `skills/hybrid-billing-idempotency/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-012 | `lgpd-audit-trail` | Skill | `1.0.0` | `skills/lgpd-audit-trail/SKILL.md` | `ACTIVE` | Aprovado |
