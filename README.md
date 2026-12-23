@@ -1,10 +1,22 @@
-# Neexus Skill Prime V5 — Hostinger First + Space_CFWD
-Pacote normativo e operacional reutilizável para greenfield e brownfield. Extraia na raiz do workspace (se existente, compare antes de substituir). Leia [MASTER-PROMPT.md](MASTER-PROMPT.md) e execute [START.md](START.md) na IA autorizada. Não execute o acervo diretamente. A pasta docs/space contém normas e templates; os resultados reais serão gerados em docs/engineering/space pelo agente local. Consulte [estado inicial](docs/space/09-initial-state.md).
+# NEEXUS MASTER DEVELOPMENT ENGINE — 5.2.0
 
-A V4 original foi lida e preservada como base; a seção 15 acrescenta o motor de curadoria. Nenhum código do Space_CFWD foi recebido ou analisado nesta sessão. Os arquivos são documentação, não software de inventário executável. Nenhum teste de aplicação, deploy ou sync foi realizado.
+Pacote canônico para iniciar, desenvolver, validar, documentar e manter aplicativos com IA.
 
-- [START](START.md) / [RESUME](RESUME.md)
-- [Índice de curadoria](docs/space/00-index.md)
-- [Modo guiado](prompts/GUIDED.md) / [Avançado](prompts/ADVANCED.md)
-- [Checklist](docs/space/02-checklist.md) / [Roadmap](docs/space/06-roadmap.md)
-- [Templates de evidências](templates/README.md)
+## Conteúdo
+- `MASTER-PROMPT.md`: regras normativas do agente.
+- `START-PROMPT.md`: prompt de inicialização para projeto novo ou existente.
+- `docs/engineering/`: documentação e governança.
+- `docs/security/`: gates DevSecOps e segurança.
+- `docs/architecture/`: arquitetura híbrida Web/PWA/Android.
+- `docs/operations/`: Hostinger, deploy, continuidade e versionamento.
+- `integration/ai-memory/`: integração proposta do ai-memory.
+- `prompts/`: prompts especializados de execução.
+
+## Uso
+1. Copie o pacote para o repositório do projeto ou mantenha-o como template central.
+2. Execute `START-PROMPT.md` na IDE/agente escolhido.
+3. O agente deve primeiro inspecionar o repositório e apresentar diagnóstico/plano.
+4. Não sobrescrever código nem declarar testes/deploy executados sem evidência.
+5. Aprovação humana obrigatória para mudanças normativas, produção, credenciais, custos e migrações destrutivas.
+
+Versão 5.2.0 é uma base documental. Não representa instalação do ai-memory nem validação de um projeto específico.

@@ -1,0 +1,16 @@
+# Catálogo de Skills — NEEXUS SKILL PRIME
+
+| ID | Skill | Prioridade | Foco |
+|---|---|---|---|
+| `SKL-001` | [multi-tenant-mysql](multi-tenant-mysql/SKILL.md) | P0 | Isolamento `tenant_id` em MySQL/MariaDB |
+| `SKL-002` | [theme-engine-5](theme-engine-5/SKILL.md) | P0 | Motor único de 5 temas + claro/escuro |
+| `SKL-003` | [hostinger-first-deploy](hostinger-first-deploy/SKILL.md) | P0 | Deploy Hostinger `H1` -> `H2` com gates |
+| `SKL-004` | [code-review-akita](code-review-akita/SKILL.md) | P1 | Revisão 5 Portas Akita Way & Clean Code |
+| `SKL-005` | [playwright-e2e-wcag](playwright-e2e-wcag/SKILL.md) | P1 | E2E Playwright & WCAG 2.2 AA |
+| `SKL-006` | [obsidian-circuit-sync](obsidian-circuit-sync/SKILL.md) | P1 | Sincronização segura para vault Obsidian |
+| `SKL-007` | [shadcn-tailwind-ui](shadcn-tailwind-ui/SKILL.md) | P2 | Componentes `shadcn/ui` + Tailwind 4 |
+| `SKL-008` | [ux-states-and-a11y](ux-states-and-a11y/SKILL.md) | P2 | Estados completos de UI & acessibilidade |
+| `SKL-009` | [motion-microinteractions](motion-microinteractions/SKILL.md) | P2 | `framer-motion` + `useReducedMotion` |
+| `SKL-010` | [auth-oidc-session](auth-oidc-session/SKILL.md) | P3 | OIDC/Auth.js server-side & cookies seguros |
+| `SKL-011` | [hybrid-billing-idempotency](hybrid-billing-idempotency/SKILL.md) | P3 | Cobrança híbrida & `idempotency_key` |
+| `SKL-012` | [lgpd-audit-trail](lgpd-audit-trail/SKILL.md) | P3 | LGPD, menores e `audit_logs` imutáveis |
