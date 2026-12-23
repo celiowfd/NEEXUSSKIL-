@@ -35,3 +35,4 @@
 | SKL-018 | `agent-orchestration-swarm` | Skill | `1.0.0` | `skills/agent-orchestration-swarm/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-019 | `pwa-offline-sync` | Skill | `1.0.0` | `skills/pwa-offline-sync/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-020 | `android-java-bridge` | Skill | `1.0.0` | `skills/android-java-bridge/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-021 | `db-migration-backup` | Skill | `1.0.0` | `skills/db-migration-backup/SKILL.md` | `ACTIVE` | Aprovado |

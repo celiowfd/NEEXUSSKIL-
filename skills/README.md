@@ -22,3 +22,4 @@
 | `SKL-018` | [agent-orchestration-swarm](agent-orchestration-swarm/SKILL.md) | P4 | Orquestração Planner -> Executor -> Evaluator |
 | `SKL-019` | [pwa-offline-sync](pwa-offline-sync/SKILL.md) | P4 | PWA offline-first, IndexedDB e fila de sync |
 | `SKL-020` | [android-java-bridge](android-java-bridge/SKILL.md) | P4 | Android Java, Room, WorkManager & Keystore |
+| `SKL-021` | [db-migration-backup](db-migration-backup/SKILL.md) | P4 | Migrações expand/contract e teste de restore |
