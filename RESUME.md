@@ -1,2 +1,5 @@
-# RESUME
-Leia MASTER-PROMPT.md, docs/engineering/00-index.md, 15-project-state.md, o último checkpoint e docs/engineering/space/00-index.md. Se ausentes, inicialize sem inventar estado. Confira Git, diff, manifesto do acervo, evidências e aprovações; marque resultados obsoletos quando revisão/ambiente mudar. Faça inventário incremental, compare alterações e reavalie candidatos afetados. Retome a próxima tarefa autorizada; finalize com duplo verde real, atualização documental e recibo Obsidian. Não faça reset de alterações locais.
+# RESUME — NEEXUS SKILL PRIME (Multi-IDE)
+
+Ao retomar este projeto em qualquer IDE ou agente (Antigravity, Codex, Claude Code, Cloud, Open Source ou No-Code/Vibe-Code):
+1. Leia [`MASTER-PROMPT.md`](MASTER-PROMPT.md), [`docs/engineering/15-project-state.md`](docs/engineering/15-project-state.md) e [`docs/engineering/16-skills-registry.md`](docs/engineering/16-skills-registry.md).
+2. Quando o usuário solicitar **atualizar relatório**, **relatório do projeto** ou **relatório analítico do projeto**, gere o relatório analítico com evidências reais, identifique o ponto exato de sequência e apresente as **3 próximas opções de desenvolvimento**.
