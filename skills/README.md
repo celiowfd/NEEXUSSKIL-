@@ -20,3 +20,5 @@
 | `SKL-016` | [tdd-red-green-refactor](tdd-red-green-refactor/SKILL.md) | P4 | Ciclo TDD Red-Green-Refactor |
 | `SKL-017` | [ai-prompt-safety](ai-prompt-safety/SKILL.md) | P4 | Proteção contra prompt injection e schema |
 | `SKL-018` | [agent-orchestration-swarm](agent-orchestration-swarm/SKILL.md) | P4 | Orquestração Planner -> Executor -> Evaluator |
+| `SKL-019` | [pwa-offline-sync](pwa-offline-sync/SKILL.md) | P4 | PWA offline-first, IndexedDB e fila de sync |
+| `SKL-020` | [android-java-bridge](android-java-bridge/SKILL.md) | P4 | Android Java, Room, WorkManager & Keystore |

@@ -33,3 +33,5 @@
 | SKL-016 | `tdd-red-green-refactor` | Skill | `1.0.0` | `skills/tdd-red-green-refactor/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-017 | `ai-prompt-safety` | Skill | `1.0.0` | `skills/ai-prompt-safety/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-018 | `agent-orchestration-swarm` | Skill | `1.0.0` | `skills/agent-orchestration-swarm/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-019 | `pwa-offline-sync` | Skill | `1.0.0` | `skills/pwa-offline-sync/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-020 | `android-java-bridge` | Skill | `1.0.0` | `skills/android-java-bridge/SKILL.md` | `ACTIVE` | Aprovado |
