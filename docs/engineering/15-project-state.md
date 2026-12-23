@@ -2,6 +2,6 @@
 
 - **Data:** 2026-12-23T13:54:58-03:00
 - **Repositório:** `E:\GITHUB\NEEXUSSKIL-` (branch `main`)
-- **Escopo:** Motor de engenharia, governança, **6 agentes** (`AGT-001`–`006`) e **16 skills** (`SKL-001`–`016`).
+- **Escopo:** Motor de engenharia, governança, **9 agentes** (`AGT-001`–`009`) e **16 skills** (`SKL-001`–`016`).
 - **Acervo de Estudo (somente leitura):** `E:\GITHUB\Space_CFWD`.
 - **Registro Canônico:** [16-skills-registry.md](16-skills-registry.md).

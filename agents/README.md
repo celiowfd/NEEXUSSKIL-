@@ -8,3 +8,6 @@
 | `AGT-004` | `backend-architect` | [backend-architect.md](backend-architect.md) | `F02`–`F04` (APIs `/api/v1`, MySQL multi-tenant) |
 | `AGT-005` | `qa-double-green` | [qa-double-green.md](qa-double-green.md) | `G03`–`G10` (Duplo Verde `V1` + `V2`) |
 | `AGT-006` | `hostinger-deploy-specialist` | [hostinger-deploy-specialist.md](hostinger-deploy-specialist.md) | `H00`–`H05`, `F10` (Hostinger `H1`/`H2`) |
+| `AGT-007` | `database-mysql-architect` | [database-mysql-architect.md](database-mysql-architect.md) | `F02`–`F04` (MySQL multi-tenant, migrações) |
+| `AGT-008` | `performance-auditor` | [performance-auditor.md](performance-auditor.md) | `F05`–`F09` (limites `H1` 120s, N+1, Web Vitals) |
+| `AGT-009` | `docs-obsidian-curator` | [docs-obsidian-curator.md](docs-obsidian-curator.md) | `F00`–`F11` (curadoria, registry, Obsidian sync) |

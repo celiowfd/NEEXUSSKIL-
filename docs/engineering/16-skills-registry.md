@@ -12,6 +12,9 @@
 | AGT-004 | `backend-architect` | Agente | `1.0.0` | `agents/backend-architect.md` | `ACTIVE` | Aprovado |
 | AGT-005 | `qa-double-green` | Agente | `1.0.0` | `agents/qa-double-green.md` | `ACTIVE` | Aprovado |
 | AGT-006 | `hostinger-deploy-specialist` | Agente | `1.0.0` | `agents/hostinger-deploy-specialist.md` | `ACTIVE` | Aprovado |
+| AGT-007 | `database-mysql-architect` | Agente | `1.0.0` | `agents/database-mysql-architect.md` | `ACTIVE` | Aprovado |
+| AGT-008 | `performance-auditor` | Agente | `1.0.0` | `agents/performance-auditor.md` | `ACTIVE` | Aprovado |
+| AGT-009 | `docs-obsidian-curator` | Agente | `1.0.0` | `agents/docs-obsidian-curator.md` | `ACTIVE` | Aprovado |
 | SKL-001 | `multi-tenant-mysql` | Skill | `1.0.0` | `skills/multi-tenant-mysql/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-002 | `theme-engine-5` | Skill | `1.0.0` | `skills/theme-engine-5/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-003 | `hostinger-first-deploy` | Skill | `1.0.0` | `skills/hostinger-first-deploy/SKILL.md` | `ACTIVE` | Aprovado |
