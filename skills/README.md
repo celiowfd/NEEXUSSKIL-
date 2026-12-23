@@ -18,3 +18,5 @@
 | `SKL-014` | [docker-vps-h2](docker-vps-h2/SKILL.md) | P4 | Docker não-root para Hostinger VPS (`H2`) |
 | `SKL-015` | [api-contract-openapi](api-contract-openapi/SKILL.md) | P4 | Contratos REST/OpenAPI e idempotência |
 | `SKL-016` | [tdd-red-green-refactor](tdd-red-green-refactor/SKILL.md) | P4 | Ciclo TDD Red-Green-Refactor |
+| `SKL-017` | [ai-prompt-safety](ai-prompt-safety/SKILL.md) | P4 | Proteção contra prompt injection e schema |
+| `SKL-018` | [agent-orchestration-swarm](agent-orchestration-swarm/SKILL.md) | P4 | Orquestração Planner -> Executor -> Evaluator |

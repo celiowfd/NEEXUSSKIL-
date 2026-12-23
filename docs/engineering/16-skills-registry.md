@@ -31,3 +31,5 @@
 | SKL-014 | `docker-vps-h2` | Skill | `1.0.0` | `skills/docker-vps-h2/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-015 | `api-contract-openapi` | Skill | `1.0.0` | `skills/api-contract-openapi/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-016 | `tdd-red-green-refactor` | Skill | `1.0.0` | `skills/tdd-red-green-refactor/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-017 | `ai-prompt-safety` | Skill | `1.0.0` | `skills/ai-prompt-safety/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-018 | `agent-orchestration-swarm` | Skill | `1.0.0` | `skills/agent-orchestration-swarm/SKILL.md` | `ACTIVE` | Aprovado |
