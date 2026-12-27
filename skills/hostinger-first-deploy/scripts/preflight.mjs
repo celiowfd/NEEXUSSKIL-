@@ -11,6 +11,8 @@ import { pathToFileURL } from "node:url";
 // Conferido em docs.hostinger.com/node.js/build-settings em 2026-12-27.
 // 18 também aparece lá, mas o Next.js 16 exige Node >= 20.9.
 export const HOSTINGER_NODE_MAJORS = [20, 22, 24];
+const isSupportedNode = (major, minor) =>
+  HOSTINGER_NODE_MAJORS.includes(major) && (major !== 20 || minor >= 9);
 const GREEN_SCRIPTS = ["test", "typecheck", "lint", "build"];
 const SKIP_DIRS = new Set([".git", "node_modules", ".next", "dist", "coverage"]);
 
@@ -81,15 +83,16 @@ export function preflight(root, { run = false, nodeVersion = process.versions.no
   }
   const scripts = pkg.scripts ?? {};
 
-  const pinned = String(pkg.engines?.node ?? "").match(/^\s*(?:\^|~|>=)?\s*v?(\d+)/);
+  const pinned = String(pkg.engines?.node ?? "").match(/^\s*(?:\^|~|>=)?\s*v?(\d+)(?:\.(\d+))?/);
   add(
     "engines.node",
-    pinned !== null && HOSTINGER_NODE_MAJORS.includes(Number(pinned[1])),
-    `declarado: ${pkg.engines?.node ?? "nada"}; aceitos: ${HOSTINGER_NODE_MAJORS.join(", ")}`,
+    // Sem versão menor ("20" ou "20.x"), vale a mais recente da linha.
+    pinned !== null && isSupportedNode(Number(pinned[1]), Number(pinned[2] ?? Infinity)),
+    `declarado: ${pkg.engines?.node ?? "nada"}; aceitos: 20.9+, 22 e 24`,
   );
   add(
     "Node local",
-    HOSTINGER_NODE_MAJORS.includes(Number.parseInt(nodeVersion, 10)),
+    isSupportedNode(...nodeVersion.split(".").map(Number)),
     `v${nodeVersion}; teste na mesma versão principal que vai para a Hostinger`,
   );
 

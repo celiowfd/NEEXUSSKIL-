@@ -85,6 +85,20 @@ test("NEGATIVO: Node fora das versões da Hostinger, `next lint` e lockfile ause
   assert.deepEqual(failed(noLock), ["lockfile"]);
 });
 
+test("Node 20 exige pelo menos 20.9 (mínimo do Next.js 16)", () => {
+  assert.deepEqual(failed(project(), { nodeVersion: "20.8.1" }), ["Node local"]);
+  assert.deepEqual(failed(project(), { nodeVersion: "20.9.0" }), []);
+  for (const [node, expected] of [
+    ["20.8.1", ["engines.node"]],
+    [">=20.0.0", ["engines.node"]],
+    [">=20.9.0", []],
+    ["20.x", []],
+    ["24", []],
+  ]) {
+    assert.deepEqual(failed(project({}, { ...validPackage, engines: { node } })), expected, node);
+  }
+});
+
 test("linha de comando devolve código 1 quando reprova", () => {
   const script = fileURLToPath(new URL("./preflight.mjs", import.meta.url));
   const { status, stdout } = spawnSync(process.execPath, [script, project()], { encoding: "utf8" });
