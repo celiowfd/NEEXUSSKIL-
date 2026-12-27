@@ -11,3 +11,4 @@
 | `AGT-007` | `database-mysql-architect` | [database-mysql-architect.md](database-mysql-architect.md) | `F02`–`F04` (MySQL multi-tenant, migrações) |
 | `AGT-008` | `performance-auditor` | [performance-auditor.md](performance-auditor.md) | `F05`–`F09` (limites `H1` 120s, N+1, Web Vitals) |
 | `AGT-009` | `docs-obsidian-curator` | [docs-obsidian-curator.md](docs-obsidian-curator.md) | `F00`–`F11` (curadoria, registry, Obsidian sync) |
+| `AGT-010` | `release-manager` | [release-manager.md](release-manager.md) | `F10`–`F11` (SemVer, `SHA256SUMS`, tags e releases) |

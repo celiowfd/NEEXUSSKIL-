@@ -23,3 +23,4 @@
 | `SKL-019` | [pwa-offline-sync](pwa-offline-sync/SKILL.md) | P4 | PWA offline-first, IndexedDB e fila de sync |
 | `SKL-020` | [android-java-bridge](android-java-bridge/SKILL.md) | P4 | Android Java, Room, WorkManager & Keystore |
 | `SKL-021` | [db-migration-backup](db-migration-backup/SKILL.md) | P4 | Migrações expand/contract e teste de restore |
+| `SKL-022` | [wordpress-rest-headless](wordpress-rest-headless/SKILL.md) | P4 | WordPress REST/webhooks sem misturar domínios |

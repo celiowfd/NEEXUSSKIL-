@@ -15,6 +15,7 @@
 | AGT-007 | `database-mysql-architect` | Agente | `1.0.0` | `agents/database-mysql-architect.md` | `ACTIVE` | Aprovado |
 | AGT-008 | `performance-auditor` | Agente | `1.0.0` | `agents/performance-auditor.md` | `ACTIVE` | Aprovado |
 | AGT-009 | `docs-obsidian-curator` | Agente | `1.0.0` | `agents/docs-obsidian-curator.md` | `ACTIVE` | Aprovado |
+| AGT-010 | `release-manager` | Agente | `1.0.0` | `agents/release-manager.md` | `ACTIVE` | Aprovado |
 | SKL-001 | `multi-tenant-mysql` | Skill | `1.0.0` | `skills/multi-tenant-mysql/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-002 | `theme-engine-5` | Skill | `1.0.0` | `skills/theme-engine-5/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-003 | `hostinger-first-deploy` | Skill | `1.0.0` | `skills/hostinger-first-deploy/SKILL.md` | `ACTIVE` | Aprovado |
@@ -36,3 +37,4 @@
 | SKL-019 | `pwa-offline-sync` | Skill | `1.0.0` | `skills/pwa-offline-sync/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-020 | `android-java-bridge` | Skill | `1.0.0` | `skills/android-java-bridge/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-021 | `db-migration-backup` | Skill | `1.0.0` | `skills/db-migration-backup/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-022 | `wordpress-rest-headless` | Skill | `1.0.0` | `skills/wordpress-rest-headless/SKILL.md` | `ACTIVE` | Aprovado |
