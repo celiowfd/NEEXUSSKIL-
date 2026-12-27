@@ -1,0 +1,37 @@
+name: Test Skill Examples
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  examples:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.4
+        env:
+          MYSQL_DATABASE: app_test
+          MYSQL_ROOT_PASSWORD: ci-only
+        ports: ["3306:3306"]
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -pci-only"
+          --health-interval=5s --health-timeout=5s --health-retries=20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Todos os exemplos (sem dependências)
+        run: node --test "skills/**/*.test.ts" "skills/**/*.test.mjs"
+      - name: Isolamento multi-tenant em MySQL 8
+        env:
+          TEST_MYSQL_URL: mysql://root:ci-only@127.0.0.1:3306/app_test
+        run: |
+          npm install --no-save --ignore-scripts mysql2@3.27.0
+          node --test skills/multi-tenant-mysql/examples/multi-tenant.test.ts
