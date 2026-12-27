@@ -1,6 +1,6 @@
 ---
 name: neexus-master
-version: 5.1.0
+version: 5.3.0
 description: Orquestrador de engenharia, curadoria, segurança, Hostinger First e Second Brain
 ---
 # Neexus Master Agent
