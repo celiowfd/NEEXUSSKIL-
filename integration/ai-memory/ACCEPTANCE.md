@@ -1,0 +1,12 @@
+# AI-Memory Acceptance
+- [ ] Commit/tag upstream fixado e licença verificada
+- [ ] Hooks/MCP revisados antes de aplicar
+- [ ] Aprovação manual confirmada para auto-improve
+- [ ] Sem captura ou transmissão externa não autorizada
+- [ ] Isolamento entre projetos/usuários testado
+- [ ] Handoff Claude Code ↔ Codex ↔ Antigravity validado
+- [ ] Memória reconciliada com Git e código
+- [ ] Prompt injection não altera regras normativas
+- [ ] Backup/restore e retenção verificados
+- [ ] Exportação filtrada ao Obsidian
+- [ ] Rollback testado

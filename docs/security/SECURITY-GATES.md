@@ -1,0 +1,13 @@
+# Security Gates
+- [ ] Threat model e classificação de dados
+- [ ] Autenticação e sessão seguras
+- [ ] Autorização server-side por recurso/tenant
+- [ ] Validação de entrada e encoding de saída
+- [ ] Proteção XSS/CSRF/SSRF/SQLi
+- [ ] Segredos fora do código e varredura
+- [ ] Rate limiting e logs sem dados sensíveis
+- [ ] Dependências/SAST/SCA/DAST conforme risco
+- [ ] Firebase Rules/RLS testadas
+- [ ] Backup e restore testados
+- [ ] OWASP ASVS aplicável revisado
+- [ ] Testes negativos de IDOR e escalada de privilégio
