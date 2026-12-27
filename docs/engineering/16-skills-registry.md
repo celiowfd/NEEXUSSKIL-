@@ -1,11 +1,11 @@
 # 16-skills-registry — Registro Canônico de Skills e Agentes
 
 - **Repositório:** `E:\GITHUB\NEEXUSSKIL-`
-- **Atualizado em:** 2026-12-23T10:13:48-03:00
+- **Atualizado em:** 2026-12-26
 
 | ID | Nome | Tipo | Versão | Origem | Status | Aprovação |
 |---|---|---|---|---|---|---|
-| SKL-000 | `neexus-master` | Agente Master | `5.2.0` | `MASTER-PROMPT.md` | `ACTIVE` | Aprovado |
+| SKL-000 | `neexus-master` | Agente Master | `5.3.0` | `MASTER-PROMPT.md` | `ACTIVE` | Aprovado |
 | AGT-001 | `ux-architect` | Agente | `1.0.0` | `agents/ux-architect.md` | `ACTIVE` | Aprovado |
 | AGT-002 | `ui-finish-gate-reviewer` | Agente | `1.0.0` | `agents/ui-finish-gate-reviewer.md` | `ACTIVE` | Aprovado |
 | AGT-003 | `security-auditor` | Agente | `1.0.0` | `agents/security-auditor.md` | `ACTIVE` | Aprovado |
@@ -25,7 +25,7 @@
 | SKL-007 | `shadcn-tailwind-ui` | Skill | `1.0.0` | `skills/shadcn-tailwind-ui/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-008 | `ux-states-and-a11y` | Skill | `1.0.0` | `skills/ux-states-and-a11y/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-009 | `motion-microinteractions` | Skill | `1.0.0` | `skills/motion-microinteractions/SKILL.md` | `ACTIVE` | Aprovado |
-| SKL-010 | `auth-oidc-session` | Skill | `1.0.0` | `skills/auth-oidc-session/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-010 | `auth-oidc-session` | Skill | `1.1.0` | `skills/auth-oidc-session/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-011 | `hybrid-billing-idempotency` | Skill | `1.0.0` | `skills/hybrid-billing-idempotency/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-012 | `lgpd-audit-trail` | Skill | `1.0.0` | `skills/lgpd-audit-trail/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-013 | `ci-cd-github-actions` | Skill | `1.0.0` | `skills/ci-cd-github-actions/SKILL.md` | `ACTIVE` | Aprovado |
