@@ -76,7 +76,7 @@ test("detecta cópia do Master Prompt", () =>
   fails(({ dir }) => fs.writeFileSync(path.join(dir, "MASTER-PROMPT (1).md"), "x"), /Cópia do Master Prompt/));
 
 test("detecta link quebrado", () =>
-  fails(({ edit }) => edit("README.md", "(START.md)", "(START-PROMPT.md)"), /Link quebrado em README\.md/));
+  fails(({ edit }) => edit("README.md", "(START.md)", "(NAO-EXISTE.md)"), /Link quebrado em README\.md/));
 
 test("detecta seção inexistente do Master", () =>
   fails(({ edit }) => edit("agents/security-auditor.md", "Seção 6", "Seção 99"), /Seção inexistente.*99/));
