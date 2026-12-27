@@ -1,47 +1,155 @@
+// Uso: node scripts/validate-registry.mjs [--write]
+// Sem --write apenas confere; com --write regrava os checksums após validar o restante.
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 
 const root = process.cwd();
-const registryPath = path.join(root, "docs", "engineering", "16-skills-registry.md");
-const registry = fs.readFileSync(registryPath, "utf8");
+const write = process.argv.includes("--write");
+const errors = [];
 
-const agentFiles = fs
-  .readdirSync(path.join(root, "agents"))
-  .filter((f) => f.endsWith(".md") && f !== "README.md");
+const abs = (rel) => path.join(root, rel);
+// Normaliza CRLF para que o hash seja igual no Windows e no Linux.
+const read = (rel) => fs.readFileSync(abs(rel), "utf8").replace(/\r\n/g, "\n");
 
-const skillDirs = fs
-  .readdirSync(path.join(root, "skills"), { withFileTypes: true })
+function walk(dir) {
+  if (!fs.existsSync(abs(dir))) return [];
+  return fs.readdirSync(abs(dir), { withFileTypes: true }).flatMap((e) => {
+    if (e.name === ".git" || e.name === "node_modules") return [];
+    const rel = dir === "." ? e.name : `${dir}/${e.name}`;
+    return e.isDirectory() ? walk(rel) : [rel];
+  });
+}
+
+const agentFiles = walk("agents").filter((f) => f.endsWith(".md") && f !== "agents/README.md");
+const skillFiles = fs
+  .readdirSync(abs("skills"), { withFileTypes: true })
   .filter((d) => d.isDirectory())
-  .map((d) => d.name);
+  .map((d) => `skills/${d.name}/SKILL.md`);
+const mdFiles = walk(".").filter((f) => f.endsWith(".md"));
 
-const missing = [];
-for (const f of agentFiles) {
-  if (!registry.includes(`agents/${f}`)) missing.push(`agents/${f}`);
+// 1. Registro: cada item existe, está registrado uma vez e tem a mesma versão.
+const registry = new Map();
+const ids = new Set();
+for (const line of read("docs/engineering/16-skills-registry.md").split("\n")) {
+  const cells = line.split("|").map((c) => c.trim().replace(/^`|`$/g, ""));
+  if (!/^(SKL|AGT)-\d+$/.test(cells[1] ?? "")) continue;
+  const [, id, , , version, origin] = cells;
+  if (ids.has(id)) errors.push(`Registro: ID duplicado ${id}`);
+  if (registry.has(origin)) errors.push(`Registro: ${origin} aparece mais de uma vez`);
+  ids.add(id);
+  registry.set(origin, { id, version });
+  if (!fs.existsSync(abs(origin))) errors.push(`Registro: ${id} aponta para arquivo ausente ${origin}`);
 }
-for (const d of skillDirs) {
-  if (!registry.includes(`skills/${d}/SKILL.md`)) missing.push(`skills/${d}/SKILL.md`);
+for (const file of [...agentFiles, ...skillFiles]) {
+  if (!fs.existsSync(abs(file))) {
+    errors.push(`Arquivo ausente: ${file}`);
+    continue;
+  }
+  const entry = registry.get(file);
+  if (!entry) {
+    errors.push(`Não registrado em 16-skills-registry.md: ${file}`);
+    continue;
+  }
+  const version = read(file).match(/^(?:version:|- \*\*Versão:\*\*)\s*`?(\d+\.\d+\.\d+)/m)?.[1];
+  if (version !== entry.version) {
+    errors.push(`Versão divergente em ${file}: arquivo ${version ?? "sem versão"}, registro ${entry.version}`);
+  }
 }
 
-if (missing.length > 0) {
-  console.error("Itens não registrados em 16-skills-registry.md:", missing);
+// 2. Versão do pacote igual em todos os lugares que a declaram.
+const version = read("VERSION").trim();
+const declared = {
+  "MASTER-PROMPT.md": /^Versão: (\d+\.\d+\.\d+)/m,
+  "AGENT.md": /^version: (\d+\.\d+\.\d+)/m,
+  "VERSIONING.md": /^Versão atual: (\d+\.\d+\.\d+)/m,
+  "README.md": /^# .*?(\d+\.\d+\.\d+)/m,
+  "MANIFEST.md": /ENGINE (\d+\.\d+\.\d+)/,
+  "CHANGELOG.md": /^## (\d+\.\d+\.\d+)/m,
+};
+for (const [file, pattern] of Object.entries(declared)) {
+  const found = read(file).match(pattern)?.[1];
+  if (found !== version) errors.push(`Versão em ${file}: ${found ?? "ausente"}, esperado ${version}`);
+}
+const masterEntry = registry.get("MASTER-PROMPT.md");
+if (masterEntry?.version !== version) {
+  errors.push(`Versão do Master no registro: ${masterEntry?.version ?? "ausente"}, esperado ${version}`);
+}
+
+// 3. Fonte normativa única.
+for (const f of fs.readdirSync(root)) {
+  if (/^MASTER-PROMPT.+\.md$/i.test(f)) errors.push(`Cópia do Master Prompt: ${f}`);
+}
+
+// 4. Links relativos e seções do Master citadas pelos demais documentos.
+const master = read("MASTER-PROMPT.md");
+const sections = new Set([...master.matchAll(/^#{2,3} (\d+(?:\.\d+)?)/gm)].map((m) => m[1]));
+for (const file of mdFiles) {
+  const text = read(file).replace(/```[\s\S]*?```/g, "").replace(/`[^`\n]*`/g, "");
+  for (const [, target] of text.matchAll(/\]\(([^)\s]+)\)/g)) {
+    if (/^(?:[a-z][a-z+.-]*:|#)/i.test(target)) continue;
+    const rel = decodeURIComponent(target.split("#")[0]);
+    if (!fs.existsSync(path.resolve(root, path.dirname(file), rel))) {
+      errors.push(`Link quebrado em ${file}: ${target}`);
+    }
+  }
+  // Só linhas que citam o Master: outros documentos também têm seções numeradas.
+  for (const line of text.split("\n")) {
+    if (file !== "MASTER-PROMPT.md" && !/master/i.test(line)) continue;
+    for (const [, list] of line.matchAll(/\bseç(?:ão|ões)\s+(\d+(?:\.\d+)?(?:(?:\s*,\s*|\s+e\s+)\d+(?:\.\d+)?)*)/gi)) {
+      for (const n of list.match(/\d+(?:\.\d+)?/g)) {
+        if (!sections.has(n)) errors.push(`Seção inexistente do Master citada em ${file}: ${n}`);
+      }
+    }
+  }
+}
+
+// 5. Fases e gates usados nos documentos precisam estar definidos.
+const definitions = master + read("docs/space/06-roadmap.md");
+const codes = (text) => new Set(text.match(/\b[FGHS]\d{2}\b/g) ?? []);
+const defined = codes(definitions);
+for (const file of mdFiles) {
+  for (const code of codes(read(file))) {
+    if (!defined.has(code)) errors.push(`Fase ou gate não definido em ${file}: ${code}`);
+  }
+}
+
+// 6. Checksums.
+const agentsSkills = [...agentFiles, ...skillFiles, "agents/README.md", "skills/README.md"];
+const core = [
+  ...fs.readdirSync(root).filter((f) => f.endsWith(".md") || f === "VERSION"),
+  ...[".agents", "docs/space", "prompts", "templates", "scripts"].flatMap(walk),
+];
+const manifests = { SHA256SUMS: core, "SHA256SUMS.agents-skills": agentsSkills };
+const render = (files) =>
+  files
+    .filter((f) => fs.existsSync(abs(f)))
+    .sort()
+    .map((f) => `${crypto.createHash("sha256").update(read(f)).digest("hex")}  ${f}\n`)
+    .join("");
+
+if (!write) {
+  for (const [name, files] of Object.entries(manifests)) {
+    const parse = (text) =>
+      new Map(text.split("\n").filter(Boolean).map((l) => [l.slice(66), l.slice(0, 64)]));
+    const actual = parse(render(files));
+    const saved = parse(fs.existsSync(abs(name)) ? read(name) : "");
+    for (const f of new Set([...actual.keys(), ...saved.keys()])) {
+      if (actual.get(f) !== saved.get(f)) errors.push(`Checksum divergente em ${name}: ${f}`);
+    }
+  }
+}
+
+if (errors.length > 0) {
+  console.error(`${errors.length} problema(s) encontrado(s):\n- ${errors.join("\n- ")}`);
+  if (errors.some((e) => e.startsWith("Checksum"))) {
+    console.error("Se a alteração foi revisada, atualize com: node scripts/validate-registry.mjs --write");
+  }
   process.exit(1);
 }
-
-const filesToHash = [
-  ...agentFiles.map((f) => `agents/${f}`),
-  ...skillDirs.map((d) => `skills/${d}/SKILL.md`),
-  "agents/README.md",
-  "skills/README.md",
-].sort();
-
-const lines = filesToHash.map((rel) => {
-  const hash = crypto
-    .createHash("sha256")
-    .update(fs.readFileSync(path.join(root, rel)))
-    .digest("hex");
-  return `${hash}  ${rel}`;
-});
-
-fs.writeFileSync(path.join(root, "SHA256SUMS.agents-skills"), lines.join("\n") + "\n", "utf8");
-console.log(`OK: ${agentFiles.length} agentes e ${skillDirs.length} skills validados. SHA256SUMS.agents-skills atualizado.`);
+if (write) {
+  for (const [name, files] of Object.entries(manifests)) fs.writeFileSync(abs(name), render(files), "utf8");
+}
+console.log(
+  `OK: ${agentFiles.length} agentes e ${skillFiles.length} skills validados. Checksums ${write ? "atualizados" : "conferidos"}.`,
+);

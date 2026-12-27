@@ -1,5 +1,8 @@
 # 19-changelog
 
+## 2026-12-26
+- Motor atualizado para a versão candidata 5.3.0: Master Prompt unificado e referências corrigidas. Detalhes em [CHANGELOG.md](../../CHANGELOG.md).
+
 ## 2026-12-16 (F01)
 - `G00` aprovado; definição do produto **Ubuntu Gestão V1.0 (`GucApp`)** registrada.
 - `E:\GITHUB\Space_CFWD` verificado com `origin` (`celiowfd/Space_CFWD`, `main` @ `be9a8e6bfad13aeb8376a1849542d82d6f09daee`).
