@@ -16,9 +16,9 @@
 | AGT-008 | `performance-auditor` | Agente | `1.0.0` | `agents/performance-auditor.md` | `ACTIVE` | Aprovado |
 | AGT-009 | `docs-obsidian-curator` | Agente | `1.0.0` | `agents/docs-obsidian-curator.md` | `ACTIVE` | Aprovado |
 | AGT-010 | `release-manager` | Agente | `1.0.0` | `agents/release-manager.md` | `ACTIVE` | Aprovado |
-| SKL-001 | `multi-tenant-mysql` | Skill | `1.0.0` | `skills/multi-tenant-mysql/SKILL.md` | `ACTIVE` | Aprovado |
-| SKL-002 | `theme-engine-5` | Skill | `1.0.0` | `skills/theme-engine-5/SKILL.md` | `ACTIVE` | Aprovado |
-| SKL-003 | `hostinger-first-deploy` | Skill | `1.0.0` | `skills/hostinger-first-deploy/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-001 | `multi-tenant-mysql` | Skill | `1.1.0` | `skills/multi-tenant-mysql/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-002 | `theme-engine-5` | Skill | `1.1.0` | `skills/theme-engine-5/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-003 | `hostinger-first-deploy` | Skill | `1.1.0` | `skills/hostinger-first-deploy/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-004 | `code-review-akita` | Skill | `1.0.0` | `skills/code-review-akita/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-005 | `playwright-e2e-wcag` | Skill | `1.0.0` | `skills/playwright-e2e-wcag/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-006 | `obsidian-circuit-sync` | Skill | `1.0.0` | `skills/obsidian-circuit-sync/SKILL.md` | `ACTIVE` | Aprovado |
