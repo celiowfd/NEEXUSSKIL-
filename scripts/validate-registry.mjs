@@ -115,17 +115,21 @@ for (const file of mdFiles) {
 }
 
 // 6. Checksums.
-const agentsSkills = [...agentFiles, ...skillFiles, "agents/README.md", "skills/README.md"];
+const agentsSkills = ["agents", "skills"].flatMap(walk);
 const core = [
   ...fs.readdirSync(root).filter((f) => f.endsWith(".md") || f === "VERSION"),
   ...[".agents", "docs/space", "prompts", "templates", "scripts"].flatMap(walk),
 ];
 const manifests = { SHA256SUMS: core, "SHA256SUMS.agents-skills": agentsSkills };
+// Binários (com byte nulo) entram sem normalização de fim de linha.
+const content = (rel) => {
+  const raw = fs.readFileSync(abs(rel));
+  return raw.includes(0) ? raw : read(rel);
+};
 const render = (files) =>
   files
-    .filter((f) => fs.existsSync(abs(f)))
     .sort()
-    .map((f) => `${crypto.createHash("sha256").update(read(f)).digest("hex")}  ${f}\n`)
+    .map((f) => `${crypto.createHash("sha256").update(content(f)).digest("hex")}  ${f}\n`)
     .join("");
 
 if (!write) {

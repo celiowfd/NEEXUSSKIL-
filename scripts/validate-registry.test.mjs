@@ -51,6 +51,12 @@ test("aceita arquivos com fim de linha do Windows", () => {
 test("detecta conteúdo alterado sem atualizar checksum", () =>
   fails(({ dir }) => fs.appendFileSync(path.join(dir, "START.md"), "x\n"), /Checksum divergente.*START\.md/));
 
+test("detecta arquivo auxiliar de skill fora dos checksums", () =>
+  fails(
+    ({ dir }) => fs.writeFileSync(path.join(dir, "skills/theme-engine-5/tokens.bin"), Buffer.from([0, 255, 13, 10])),
+    /Checksum divergente em SHA256SUMS\.agents-skills: skills\/theme-engine-5\/tokens\.bin/,
+  ));
+
 test("detecta skill não registrada", () =>
   fails(({ dir }) => {
     fs.mkdirSync(path.join(dir, "skills/nova"));
