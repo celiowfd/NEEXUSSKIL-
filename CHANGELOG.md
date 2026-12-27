@@ -6,6 +6,8 @@
 - Removidas as cópias `MASTER-PROMPT (1).md` e `MASTER-PROMPT (2).md`; o histórico do Git as preserva.
 - README deixa de citar arquivos e pastas inexistentes.
 - `validate-registry.mjs` agora confere checksums em vez de regravá-los e valida registro, versões, links e seções citadas.
+- Skills `multi-tenant-mysql`, `auth-oidc-session`, `hostinger-first-deploy` e `theme-engine-5` na versão 1.1.0, com exemplos, comandos e testes executados no CI.
+- Node 22 adotado como versão do projeto (`docs/engineering/02-cloud.md`).
 
 ## 5.2.0
 - Consolidado Master Prompt e Start Prompt.

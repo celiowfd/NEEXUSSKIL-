@@ -23,3 +23,13 @@
 | `SKL-019` | [pwa-offline-sync](pwa-offline-sync/SKILL.md) | P4 | PWA offline-first, IndexedDB e fila de sync |
 | `SKL-020` | [android-java-bridge](android-java-bridge/SKILL.md) | P4 | Android Java, Room, WorkManager & Keystore |
 | `SKL-021` | [db-migration-backup](db-migration-backup/SKILL.md) | P4 | Migrações expand/contract e teste de restore |
+
+## Skills com exemplos testados
+
+`multi-tenant-mysql`, `auth-oidc-session`, `hostinger-first-deploy` e `theme-engine-5` trazem código pronto para adaptar, comandos e testes que rodam sem instalar dependências (Node >= 22.18):
+
+```sh
+node --test "skills/**/*.test.ts" "skills/**/*.test.mjs"
+```
+
+Os exemplos importam com extensão `.ts` para rodar direto no Node. Ao copiar para um app Next.js, remova a extensão dos imports ou ative `allowImportingTsExtensions` no `tsconfig.json`.
