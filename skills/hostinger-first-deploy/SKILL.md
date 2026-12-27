@@ -39,6 +39,16 @@ No `H1` o app é desligado após um período sem tráfego e volta na próxima re
 
 ### 1. Verificar o projeto (`H02`)
 
+O projeto usa **Node 22** no computador, no CI e na Hostinger. Com o [nvm-windows](https://github.com/coreybutler/nvm-windows), ele convive com outras versões:
+
+```powershell
+nvm install 22
+nvm use 22
+node --version    # v22.x
+```
+
+O suporte oficial ao Node 22 [termina em 2027-04-30](https://github.com/nodejs/Release). Planeje a troca para o 24 antes disso: altere `NODE_MAJOR` no script, `engines.node`, o CI e a ficha.
+
 ```powershell
 node skills/hostinger-first-deploy/scripts/preflight.mjs E:\caminho\do\projeto --run
 ```
@@ -50,7 +60,7 @@ O [preflight.mjs](scripts/preflight.mjs) confere versão do Node, lockfile, scri
 | Campo | Valor para Next.js 16 |
 |---|---|
 | Framework | Next.js |
-| Versão do Node | 22 ou 24, igual a `engines.node` |
+| Versão do Node | 22, com `"engines": { "node": "22.x" }` no `package.json` |
 | Diretório raiz | `/`, ou a subpasta em monorepo |
 | Script de build | `build` |
 | Diretório de saída | `.next` |
@@ -89,7 +99,7 @@ Entre também com um usuário de teste e confira os logs no hPanel.
 
 | Erro | Correção |
 |---|---|
-| Testar em Node 26 e publicar em outra versão | A Hostinger lista 18, 20, 22 e 24; use localmente a mesma da ficha |
+| Testar em Node 26 e publicar em Node 22 | Use Node 22 também no computador; a Hostinger lista só 18, 20, 22 e 24 |
 | Script `lint` com `next lint` | Removido no Next.js 16; use `eslint .` |
 | Script de build que inicia servidor | `build` só compila; caso contrário estoura o tempo limite |
 | Mudar `NEXT_PUBLIC_*` e só reiniciar | É gravada no build: exige novo deploy |

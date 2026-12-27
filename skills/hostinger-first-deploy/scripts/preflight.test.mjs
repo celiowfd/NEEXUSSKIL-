@@ -85,17 +85,17 @@ test("NEGATIVO: Node fora das versões da Hostinger, `next lint` e lockfile ause
   assert.deepEqual(failed(noLock), ["lockfile"]);
 });
 
-test("Node 20 exige pelo menos 20.9 (mínimo do Next.js 16)", () => {
-  assert.deepEqual(failed(project(), { nodeVersion: "20.8.1" }), ["Node local"]);
-  assert.deepEqual(failed(project(), { nodeVersion: "20.9.0" }), []);
-  for (const [node, expected] of [
-    ["20.8.1", ["engines.node"]],
-    [">=20.0.0", ["engines.node"]],
-    [">=20.9.0", []],
-    ["20.x", []],
-    ["24", []],
-  ]) {
-    assert.deepEqual(failed(project({}, { ...validPackage, engines: { node } })), expected, node);
+test("só aceita Node 22, na versão local e em engines.node", () => {
+  for (const nodeVersion of ["20.19.0", "24.1.0", "26.13.1"]) {
+    assert.deepEqual(failed(project(), { nodeVersion }), ["Node local"], nodeVersion);
+  }
+  for (const node of ["22", "22.x", "^22.12.0", "~22.12", "v22.12.0"]) {
+    assert.deepEqual(failed(project({}, { ...validPackage, engines: { node } })), [], node);
+  }
+  // Faixa aberta permite outra versão principal; não fixa o Node 22.
+  for (const node of ["20.x", "24.x", ">=22", "22.x || 24.x", "220"]) {
+    const root = project({}, { ...validPackage, engines: { node } });
+    assert.deepEqual(failed(root), ["engines.node"], node);
   }
 });
 
