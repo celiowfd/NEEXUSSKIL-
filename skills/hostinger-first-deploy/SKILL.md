@@ -5,6 +5,12 @@ description: Fluxo normativo Hostinger First (H1 Web App Node.js -> H2 VPS -> H3
 ---
 # Skill: `hostinger-first-deploy`
 
+## Quando usar
+- Escolher hospedagem, preparar pacote/ficha hPanel, publicar, verificar ou reverter deploy Hostinger.
+
+## Inputs
+- Inventário do app, plano Hostinger, domínio/SSL, variáveis de ambiente (nomes), evidências de build.
+
 ## Regras
 1. Avaliar `H1` (Hostinger Web App Node.js) antes de propor `H2` (VPS) ou `H3` (cloud externa).
 2. Validar `npm.cmd run typecheck`, `lint`, `build` e `test` (Duplo Verde) antes de gerar ficha hPanel.
@@ -110,6 +116,12 @@ Entre também com um usuário de teste e confira os logs no hPanel.
 ```sh
 node --test skills/hostinger-first-deploy/scripts/preflight.test.mjs
 ```
+
+## Saída esperada
+- Decisão H1/H2/H3, ficha de deploy, smoke test e runbook de rollback.
+
+## Limites
+- Especialização opcional; N/A para Neexus. Não publicar sem GO/NO-GO humano.
 
 ## Fontes
 Consultadas em 2026-12-27; confirme no plano real antes do `H01`: [visão geral](https://docs.hostinger.com/node.js/overview), [configurações de build](https://docs.hostinger.com/node.js/build-settings), [como publicar um app Node.js](https://www.hostinger.com/support/how-to-deploy-a-nodejs-website-in-hostinger/) e [migração para o Next.js 16](https://nextjs.org/docs/app/guides/upgrading/version-16).

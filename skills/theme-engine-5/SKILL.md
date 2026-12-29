@@ -7,6 +7,12 @@ description: Motor único de 5 temas (Ametista, Rubi, Ônix, Safira, Âmbar) com
 
 O tema muda **valores de tokens**, nunca componentes. Um botão usa `bg-primary` e funciona nas dez combinações.
 
+## Quando usar
+- Criar/ajustar tema, tokens de cor, modo escuro ou preferência visual.
+
+## Inputs
+- Paleta/tokens da marca, componentes UI, requisitos de contraste/acessibilidade.
+
 ## Regras
 1. Nunca duplicar componentes ou aplicações para criar temas.
 2. Usar `[data-theme="ametista|rubi|onix|safira|ambar"]` e `.dark` sobre tokens semânticos (`--primary`, `--ring`, `--background`, `--foreground`).
@@ -83,3 +89,9 @@ git grep -nE "(bg|text|border|ring)-(red|purple|violet|blue|amber|orange|zinc|gr
 - [ ] O `git grep` acima não encontra cor fixa nova.
 - [ ] Recarregar a página não mostra outro tema antes do correto.
 - [ ] Trocar o tema de um tenant não altera o de outro.
+
+## Saída esperada
+- Motor de temas por tokens (sem duplicar componentes) com persistência segura.
+
+## Limites
+- Não hardcodar cor por tema em componentes. Validar acessibilidade.

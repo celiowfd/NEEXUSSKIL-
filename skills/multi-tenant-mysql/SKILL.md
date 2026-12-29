@@ -7,6 +7,12 @@ description: Padrão obrigatório de isolamento multi-tenant para MySQL/MariaDB 
 
 O MySQL não tem RLS: se uma única query esquecer o `tenant_id`, um cliente vê os dados de outro. A proteção vem de três camadas: sessão, query e chave estrangeira.
 
+## Quando usar
+- Criar/revisar tabela, query, repositório ou endpoint multi-tenant em MySQL/MariaDB.
+
+## Inputs
+- Schema, sessão autenticada, repositórios/queries, testes.
+
 ## Regras
 1. Toda tabela de domínio possui `tenant_id` indexado.
 2. `tenant_id` é sempre extraído da sessão autenticada no servidor, nunca confiado do payload do cliente.
@@ -79,5 +85,11 @@ O SQLite serve para o ciclo rápido. Antes de um gate, rode no mesmo SGBD da pro
 - [ ] Leitura, alteração e remoção cross-tenant têm teste negativo com `403`.
 - [ ] Os testes passaram no MySQL/MariaDB, não só no SQLite.
 - [ ] Nenhum `tenantId` é lido de corpo, query string ou cabeçalho.
+
+## Saída esperada
+- Schema/indexação por tenant, guardas de escopo e testes negativos cross-tenant.
+
+## Limites
+- Especialização opcional; N/A para Neexus (sem DB).
 
 Skills relacionadas: [auth-oidc-session](../auth-oidc-session/SKILL.md) (origem da sessão) e [db-migration-backup](../db-migration-backup/SKILL.md) (migração de tabelas existentes).

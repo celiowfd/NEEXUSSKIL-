@@ -7,6 +7,12 @@ description: Autenticação OIDC/Auth.js com sessão server-side, cookies HttpOn
 
 O provedor OIDC diz **quem** é a pessoa. O banco do app diz **a qual tenant** ela pertence e **o que** pode fazer. A decisão acontece no servidor, em cada rota.
 
+## Quando usar
+- Login, proteção de rotas/Server Actions, revisão de sessão/papéis/CSRF.
+
+## Inputs
+- Provider OIDC, variáveis de ambiente, modelo de membership/tenant, rotas a proteger.
+
 ## Regras
 1. Nunca simular autenticação ou hardcodar credenciais padrão.
 2. Sessão validada no servidor; `tenant_id` e `role` sempre derivados da credencial verificada.
@@ -110,5 +116,11 @@ O segundo `curl` mostra só os cookies emitidos antes do login. Confira o `__Sec
 - [ ] Remover o vínculo de um usuário bloqueia a próxima requisição.
 - [ ] Mutação com `Origin` diferente ou ausente dá `403`.
 - [ ] Nenhum segredo tem valor padrão ou prefixo `NEXT_PUBLIC_`.
+
+## Saída esperada
+- Sessão server-side segura, guards reutilizáveis e testes negativos 401/403/CSRF.
+
+## Limites
+- Especialização opcional; N/A para Neexus (sem DB/auth de produto). Não hardcodar segredos.
 
 Fontes: [sessão no Auth.js](https://authjs.dev/guides/extending-the-session). Skills relacionadas: [multi-tenant-mysql](../multi-tenant-mysql/SKILL.md) e [hybrid-billing-idempotency](../hybrid-billing-idempotency/SKILL.md) (webhooks).
