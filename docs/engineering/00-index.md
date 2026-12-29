@@ -3,9 +3,9 @@
 Este diretório contém a documentação canônica versionada neste workspace. Atualizar junto ao código e registrar decisões em ADR. Ver `MASTER-PROMPT.md` para a lista completa de documentos exigidos.
 
 ## Escopo (clareza de identidade)
-- **Motor (este repo):** `NEEXUSSKIL-` — NEEXUS MASTER DEVELOPMENT ENGINE v5.3.0. Documentos de estado/registro do motor: `15-project-state.md`, `16-skills-registry.md`, `19-changelog.md`, `20-risk-register.md`, `space/*`.
-- **Projeto-alvo documentado aqui (contexto ativo):** Ubuntu Gestão V1.0 (GucApp), produto em `E:\GITHUB\Space_CFWD` (`celiowfd/Space_CFWD`). PRD/cloud/domain/data/api/design/security/roadmap/hosting referem-se a esse alvo enquanto não houver separação formal.
-- **Regra:** não confundir documentação do motor com documentação do produto; decisões de escopo devem ser registradas em ADR/estado (ver R-005).
+- **Neexus (este repo):** `NEEXUSSKIL-` — repositório de **agentes e skills** (registry/validação/distribuição). **Sem banco de dados e sem app de produto.**
+- **Documentos ativos do Neexus:** `15-project-state.md`, `16-skills-registry.md`, `19-changelog.md`, `20-risk-register.md`, `space/*`, ADRs aplicáveis ao motor.
+- **Contexto externo/histórico (não aplicável ao Neexus):** PRD/cloud/domain/data/api/design/security/roadmap/hosting e ADR/MOD de GucApp/DB/Firebase foram registrados como experimento de projeto-alvo; permanecem apenas como histórico, **NÃO fazem parte do escopo do Neexus**.
 
 ## Documentos principais
 - [01-prd.md](01-prd.md) — PRD do projeto-alvo (GucApp)
