@@ -5,7 +5,24 @@ description: PWA offline-first com service worker, cache versionado, IndexedDB, 
 ---
 # Skill: `pwa-offline-sync`
 
+## Quando usar
+- Apps web com requisito offline/sincronização.
+
+## Inputs
+- Entidades sincronizáveis, regras de conflito, limites de cache.
+
 ## Regras
-1. Usar IDs estáveis, `operationId`/`idempotency_key` e versão do registro para resolução de conflitos.
-2. Fila persistente em IndexedDB com retries limitados e backoff.
-3. Nunca cachear dados privados indiscriminadamente; limpar cache sensível no logout ou troca de tenant.
+1. Usar IDs estáveis, `operationId`/`idempotency_key` e versão de registro para conflitos.
+2. Fila persistente (IndexedDB) com retries limitados e backoff.
+3. Nunca cachear dados privados indiscriminadamente; limpar cache sensível no logout/troca de tenant.
+
+## Checklist
+- [ ] Reenvio idempotente.
+- [ ] Conflitos tratados.
+- [ ] Cache sensível controlado.
+
+## Saída esperada
+- Sincronização previsível e segura.
+
+## Limites
+- Especialização opcional; N/A para Neexus.

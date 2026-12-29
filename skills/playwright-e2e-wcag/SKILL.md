@@ -5,7 +5,19 @@ description: Testes E2E automatizados com Playwright e verificação de acessibi
 ---
 # Skill: `playwright-e2e-wcag`
 
+## Quando usar
+- Validar fluxos críticos web e regressões de UI/acessibilidade.
+
+## Inputs
+- Fluxos críticos, ambiente de teste, critérios WCAG.
+
 ## Checklist de Execução
-1. **Fluxos Críticos:** Login, troca de tema (`ametista|rubi|onix|safira|ambar`), navegação e isolamento de tenant.
-2. **Acessibilidade:** Navegação por teclado, foco visível, contraste e ausência de overflow horizontal mobile-first.
-3. **Evidência:** Registrar relatório de execução; `NOT_RUN` ou `FAIL` bloqueia gate `G05`/`G09`.
+1. **Fluxos críticos:** login, navegação, ações principais e estados de erro.
+2. **Acessibilidade:** teclado, foco visível, contraste e ausência de overflow mobile-first.
+3. **Evidência:** registrar relatório; `NOT_RUN` ou `FAIL` bloqueia gate.
+
+## Saída esperada
+- Relatório E2E/WCAG com evidências.
+
+## Limites
+- Não marcar PASS sem execução real.

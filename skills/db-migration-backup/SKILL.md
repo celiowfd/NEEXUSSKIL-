@@ -5,7 +5,24 @@ description: Migrações compatíveis (expand/contract), backup consistente e te
 ---
 # Skill: `db-migration-backup`
 
+## Quando usar
+- Mudanças de schema/dados em ambientes com persistência.
+
+## Inputs
+- Schema atual, migration proposta, política de backup/restore.
+
 ## Regras
-1. Toda migração de banco deve ser versionada e compatível (estratégia expand/contract para mudanças sem downtime).
+1. Toda migração deve ser versionada e compatível (expand/contract quando necessário).
 2. Nunca restaurar backup antigo sobre dados novos em produção sem plano aprovado.
-3. Testar restauração de backup em ambiente isolado antes de aprovar `G10`/`H04`.
+3. Testar restauração em ambiente isolado antes de gate de produção.
+
+## Checklist
+- [ ] Up/down definidos.
+- [ ] Backup verificado.
+- [ ] Restore testado.
+
+## Saída esperada
+- Migration segura, reversível e auditável.
+
+## Limites
+- Especialização opcional; N/A para Neexus (sem DB).
