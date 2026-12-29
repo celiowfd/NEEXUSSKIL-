@@ -17,13 +17,13 @@
 - [x] `npm.cmd run test` — PASS (exit 0, 4 files/11 tests, 2026-12-28).
 - [x] `npm.cmd run build` — PASS (exit 0, Next.js 16.5.2, 2026-12-28).
 - [ ] Ambiente alinhado ao target: Node 22.x LTS (local atual: v26.13.1).
-- [ ] Instalação reprodutível: `npm.cmd ci` em ambiente limpo (lockfile íntegro).
-- [ ] Cobertura medida/registrada (meta domínio inicial 80% conforme master, ajustável por ADR).
+- [ ] Instalação reprodutível: `npm.cmd ci` em ambiente limpo (lockfile íntegro) — não executado (invasivo).
+- [ ] Cobertura medida/registrada — BLOCKED local (faltando `@vitest/coverage-v8`; não instalado).
 
 ## Segurança / qualidade (V2)
-- [ ] SAST (lint security rules / análise estática) — NOT_RUN.
-- [ ] SCA / dependências vulneráveis — NOT_RUN.
-- [ ] Secret scanning — NOT_RUN.
+- [x] SAST básico (ESLint) — PASS (exit 0, 2026-12-28). Regras de segurança específicas: NOT_RUN.
+- [x] SCA / dependências vulneráveis (`npm.cmd audit --json`) — PASS (exit 0, 0 vulnerabilities; 501 deps totais; 2026-12-28).
+- [ ] Secret scanning — IN_PROGRESS/NOT_RUN (varredura local iniciada; sem resultado final nesta sessão).
 - [ ] Revisão de headers/CORS/CSP/CSRF para rotas existentes — NOT_RUN.
 - [ ] Testes negativos de autorização/tenant (quando módulo existir) — NOT_RUN.
 
