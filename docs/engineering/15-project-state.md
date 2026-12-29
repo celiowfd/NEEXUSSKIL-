@@ -8,7 +8,7 @@
 
 ## Contexto de produto alvo (misturado neste workspace)
 - Os docs `01-prd`, `02-cloud`, `03-domain`, `04-data`, `05-api`, `09-design-system`, `10-security`, `13-roadmap` descrevem o produto **Ubuntu Gestão V1.0 (GucApp)** com repo alvo `E:\GITHUB\Space_CFWD` (`celiowfd/Space_CFWD`, branch `main`). Isso é **contexto de projeto-alvo**, não a identidade do motor NEEXUSSKIL.
-- **Conflito a resolver (R-005):** Space_CFWD é tratado como produto-alvo no PRD/roadmap e como acervo de estudo no MASTER/START/docs space.
+- **Decisão (ADR-003, aprovado):** Space_CFWD é produto-alvo GucApp (primário) com acervo embutido de estudo/skills; acervo permanece somente leitura até curadoria/aprovação.
 
 ## Space_CFWD (revalidação read-only 2026-12-28)
 - **Existe e não está vazio.** 19 diretórios / 121 arquivos no top-level; `app/`, `components/`, `docs/`, `package.json`, `tsconfig.json`, `components.json`, `node_modules/` presentes; 50 arquivos `SKILL.md` encontrados recursivamente; muitos `.zip` na raiz.
@@ -23,5 +23,5 @@
 
 ## Próximo passo objetivo
 1. Validar commit local dos ajustes de estado/manifesto (autorizado pelo usuário na sessão; mensagem proposta: `chore: reconcile state and space inventory evidence`).
-2. Aprovar/rejeitar ADR-003 (papel de `Space_CFWD` como produto-alvo com acervo embutido) — destrava R-005.
+2. ADR-003 aprovado (R-005 mitigado). Próximo: executar checklist G01 em Node 22 LTS/CI limpo com SAST/SCA/secret-scan e evidências.
 3. Executar checklist G01 (`docs/engineering/audits/G01-checklist.md`) em Node 22 LTS/CI limpo, com SAST/SCA/secret-scan e evidências.
