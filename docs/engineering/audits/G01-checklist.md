@@ -24,8 +24,8 @@
 - [x] SAST básico (ESLint) — PASS (exit 0, 2026-12-28). Regras de segurança específicas: NOT_RUN.
 - [x] SCA / dependências vulneráveis (`npm.cmd audit --json`) — PASS (exit 0, 0 vulnerabilities; 501 deps totais; 2026-12-28).
 - [x] Secret scanning (varredura local por padrões, 2026-12-28) — **PASS com ressalva**: 68 matches de padrão encontrados, todos em diretórios de acervo/pacotes embutidos (`agency-agents`, `ai-memory`, `graphify`, `invoiceninja`, etc.); **0 matches no código do produto (`app/`, `components/`, `lib/`)**. Matches aparentam fixtures/exemplos/docs de terceiros; revisar antes de qualquer adoção de acervo. Não substituir por secret scanner dedicado.
-- [ ] Revisão de headers/CORS/CSP/CSRF para rotas existentes — NOT_RUN.
-- [ ] Testes negativos de autorização/tenant (quando módulo existir) — NOT_RUN.
+- [x] Revisão rápida de rotas API existentes (2026-12-28) — **FINDING**: `POST /api/v1/nuclei` e `PATCH /api/v1/tenant/theme` não exigem auth/tenant; `nuclei` POST passa contexto `null` ao create. GET `/api/v1/nuclei` fail-closed 401. Sem rate limit/CSRF/CSP evidenciado nas rotas. Ver R-008.
+- [ ] Testes negativos de autorização/tenant (quando módulo existir) — NOT_RUN (bloqueado por ausência de auth).
 
 ## Documentação / decisão
 - [ ] `15-project-state.md` atualizado com evidências e decisão R-005.
