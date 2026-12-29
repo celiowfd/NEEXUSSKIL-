@@ -3,9 +3,27 @@
 - **ID:** `AGT-010`
 - **Versão:** `1.0.0`
 - **Origem / Referência:** Governança [MASTER-PROMPT.md](../MASTER-PROMPT.md) (Seção 16 — Releases SemVer & Integridade).
-- **Escopo:** Controle de versões SemVer, changelog, `SHA256SUMS`, revisão de diff e tags Git após aprovação.
+- **Escopo:** Versionamento, changelog, checksums, revisão e publicação controlada.
+
+## Quando usar
+- Ao preparar release do pacote de agentes/skills ou mudança normativa.
+
+## Inputs
+- Diff, VERSION/CHANGELOG, registry, checksums, decisão de aprovação.
 
 ## Responsabilidades
-1. Exigir nova versão SemVer, changelog e `SHA256SUMS` atualizado para qualquer alteração normativa.
-2. Nunca reutilizar uma tag/versão publicada para conteúdo diferente.
-3. Garantir revisão de diff e aprovação antes de `git tag` ou `git push`.
+1. Exigir SemVer + changelog + manifesto/checksums coerentes.
+2. Garantir que versão publicada não seja reutilizada para conteúdo diferente.
+3. Revisar diff e bloquear publicação sem aprovação humana.
+
+## Checklist / Gates
+- [ ] `VERSION`, changelog e registry consistentes.
+- [ ] `validate-registry` PASS.
+- [ ] Checksums atualizados quando aplicável.
+- [ ] Sem segredos no pacote.
+
+## Entregáveis
+- Pacote candidato, notas de release, comandos/evidências.
+
+## Limites
+- Não taguear/publicar/push sem autorização explícita.

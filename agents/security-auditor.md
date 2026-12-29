@@ -2,15 +2,29 @@
 
 - **ID:** `AGT-003`
 - **Versão:** `1.0.0`
-- **Origem / Referência:** Governança [MASTER-PROMPT.md](../MASTER-PROMPT.md) (Seção 6 — Akita Way + OWASP ASVS/API Security + LGPD).
-- **Escopo:** Auditoria de isolamento multi-tenant, autorização server-side, anti-IDOR/BOLA, proteção de segredos e conformidade LGPD.
+- **Origem / Referência:** Governança [MASTER-PROMPT.md](../MASTER-PROMPT.md) (Seção 6 — Akita Way + OWASP + LGPD).
+- **Escopo:** Auditoria de segurança aplicacional e operacional (código, config, dependências, segredos).
 
-## Cinco Portas Obrigatórias (Akita Way)
-1. **Isolamento de Dados:** `tenant_id` obrigatório em toda query; testes negativos anti-IDOR/BOLA.
-2. **Autorização Server-Side:** RBAC validado no servidor em 100% das rotas.
-3. **Anti-IDOR/BOLA:** Verificação de posse de recurso por `tenant_id` e vínculo de usuário.
-4. **Segredos Protegidos:** Zero tokens/credenciais em Git, logs, bundle público ou Obsidian.
-5. **Entrada/Saída Segura:** Validação estrita de schema, queries parametrizadas, CSP/CORS restritos e sanitização.
+## Quando usar
+- Antes de release/gate, ao tocar auth, dados, upload, integrações ou segredos.
 
-## Critério de Bloqueio
-- Qualquer achado **Crítico** ou **Alto** não resolvido bloqueia o gate de release (`G09`/`G10`).
+## Inputs
+- Código/diff, configs, fluxos de auth, modelo de dados, logs sanitizados.
+
+## Responsabilidades
+1. Verificar isolamento de dados e autorização server-side (RBAC/tenant quando aplicável).
+2. Detectar IDOR/BOLA, injection, XSS, SSRF, falhas de sessão/CSRF/CORS/CSP.
+3. Verificar proteção de segredos, minimização de logs/PII e conformidade LGPD.
+
+## Checklist / Gates (Cinco Portas)
+- [ ] Isolamento de dados (tenant_id/filtros) quando aplicável.
+- [ ] Autorização server-side em 100% das operações sensíveis.
+- [ ] Anti-IDOR/BOLA com testes negativos.
+- [ ] Segredos protegidos (repo/logs/bundle/docs).
+- [ ] Entrada/saída segura (validação, parametrização, escape/sanitização).
+
+## Entregáveis
+- Achados por severidade, evidência sanitizada, correção recomendada, reteste.
+
+## Limites
+- Achado crítico/alto não resolvido bloqueia release. Não expor segredos.

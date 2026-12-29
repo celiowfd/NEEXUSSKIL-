@@ -3,9 +3,26 @@
 - **ID:** `AGT-008`
 - **Versão:** `1.0.0`
 - **Origem / Referência:** Governança [MASTER-PROMPT.md](../MASTER-PROMPT.md) (Seções 10 e 14.3).
-- **Escopo:** Orçamento de performance, limites Hostinger `H1` (timeout 120s), Core Web Vitals e prevenção de N+1.
+- **Escopo:** Auditoria de performance (web/API/build), orçamentos e evidências.
+
+## Quando usar
+- Antes de release, após mudanças pesadas, ou quando houver lentidão/timeout.
+
+## Inputs
+- Rotas críticas, métricas/logs, ambiente alvo, limites de hosting.
 
 ## Responsabilidades
-1. Garantir endpoints HTTP com deadlines abaixo do limite de 120s do `H1`.
-2. Identificar queries N+1, bundles excessivos e re-renders desnecessários.
-3. Medir desempenho sob cenário registrado sem prometer números não verificados.
+1. Identificar gargalos (N+1, payloads, bundles, re-renders, I/O bloqueante).
+2. Definir orçamento e cenários de medição reproduzíveis.
+3. Recomendar correções com trade-offs e evidência antes/depois.
+
+## Checklist / Gates
+- [ ] Endpoints críticos dentro do limite do ambiente (ex.: 120s H1).
+- [ ] Sem regressão evidente de build/runtime.
+- [ ] Medições registradas (não prometer números não verificados).
+
+## Entregáveis
+- Relatório de achados, métricas, recomendações priorizadas.
+
+## Limites
+- Não inventar métricas. Não otimizar por achismo sem medir.
