@@ -23,7 +23,7 @@
 ## Segurança / qualidade (V2)
 - [x] SAST básico (ESLint) — PASS (exit 0, 2026-12-28). Regras de segurança específicas: NOT_RUN.
 - [x] SCA / dependências vulneráveis (`npm.cmd audit --json`) — PASS (exit 0, 0 vulnerabilities; 501 deps totais; 2026-12-28).
-- [ ] Secret scanning — IN_PROGRESS/NOT_RUN (varredura local iniciada; sem resultado final nesta sessão).
+- [x] Secret scanning (varredura local por padrões, 2026-12-28) — **PASS com ressalva**: 68 matches de padrão encontrados, todos em diretórios de acervo/pacotes embutidos (`agency-agents`, `ai-memory`, `graphify`, `invoiceninja`, etc.); **0 matches no código do produto (`app/`, `components/`, `lib/`)**. Matches aparentam fixtures/exemplos/docs de terceiros; revisar antes de qualquer adoção de acervo. Não substituir por secret scanner dedicado.
 - [ ] Revisão de headers/CORS/CSP/CSRF para rotas existentes — NOT_RUN.
 - [ ] Testes negativos de autorização/tenant (quando módulo existir) — NOT_RUN.
 
