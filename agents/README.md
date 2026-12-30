@@ -1,4 +1,6 @@
-# Roteamento de Agentes — NEEXUS SKILL PRIME
+# Roteamento de Agentes — NEEXUS
+
+Catálogo de agentes do Neexus (repo de agentes e skills). Especializações (DB/Hostinger/etc.) são opcionais conforme o projeto consumidor.
 
 | ID | Agente | Arquivo | Fases / Gatilhos |
 |---|---|---|---|

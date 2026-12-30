@@ -1,6 +1,6 @@
-# NEEXUS MASTER DEVELOPMENT ENGINE — 5.3.0
+# NEEXUS — Repositório de Agentes e Skills — 5.3.0
 
-Pacote canônico para iniciar, desenvolver, validar, documentar e manter aplicativos com IA.
+Repositório canônico do Neexus para **agentes e skills** reutilizáveis em projetos com IA. **Escopo atual:** catálogo, governança, validação e distribuição de agentes/skills (sem banco de dados e sem app de produto neste repo).
 
 ## Conteúdo
 - [MASTER-PROMPT.md](MASTER-PROMPT.md): regras normativas do agente, fonte única.
@@ -15,11 +15,10 @@ Pacote canônico para iniciar, desenvolver, validar, documentar e manter aplicat
 - [VERSIONING.md](VERSIONING.md) e [CHANGELOG.md](CHANGELOG.md): versionamento e histórico.
 
 ## Uso
-1. Copie o pacote para o repositório do projeto ou mantenha-o como template central.
-2. Execute `START.md` na IDE ou agente escolhido; para retomar, use `RESUME.md`.
-3. O agente deve primeiro inspecionar o repositório e apresentar diagnóstico e plano.
-4. Não sobrescrever código nem declarar testes ou deploy executados sem evidência.
-5. Aprovação humana obrigatória para mudanças normativas, produção, credenciais, custos e migrações destrutivas.
+1. Use este repo como fonte canônica de agentes/skills.
+2. Para consumir em um projeto: copie/referencie os arquivos necessários e siga o registry/checksums.
+3. Para evoluir o catálogo: edite o agente/skill, atualize registry/docs e rode a validação.
+4. Não declarar testes/validações sem evidência. Aprovação humana para mudanças normativas/publicação.
 
 ## Validação
 `node scripts/validate-registry.mjs` confere registro, versões, links, seções citadas e checksums. Depois de uma alteração revisada, execute com `--write` para atualizar os checksums. Testes do validador: `node --test scripts/validate-registry.test.mjs`.

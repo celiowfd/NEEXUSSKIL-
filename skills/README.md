@@ -1,4 +1,6 @@
-# Catálogo de Skills — NEEXUS SKILL PRIME
+# Catálogo de Skills — NEEXUS
+
+Catálogo de skills do Neexus (repo de agentes e skills). Skills marcadas como especialização são opcionais conforme o projeto consumidor.
 
 | ID | Skill | Prioridade | Foco |
 |---|---|---|---|
