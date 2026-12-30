@@ -1,5 +1,5 @@
 # Política obrigatória de versionamento
-Versão atual: 5.3.0 (candidata, não publicada).
+Versão atual: 5.4.0 (candidata, não publicada).
 - PATCH: correção compatível sem nova capacidade; MINOR: capacidade compatível; MAJOR: mudança incompatível de contratos ou governança.
 - Antes de alterar: conferir VERSION, tags, histórico, manifesto e git status; se houver versão superior ou colisão, parar e reconciliar. Não sobrescrever arquivos locais divergentes.
 - Preparar release em branch autorizada; atualizar VERSION, AGENT.md, cabeçalho MASTER-PROMPT.md, metadados dos adaptadores, CHANGELOG.md e README quando necessário. Registrar motivo, arquivos, compatibilidade, migração, evidências e riscos.

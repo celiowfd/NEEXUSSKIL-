@@ -5,7 +5,7 @@
 
 | ID | Nome | Tipo | Versão | Origem | Status | Aprovação |
 |---|---|---|---|---|---|---|
-| SKL-000 | `neexus-master` | Agente Master | `5.3.0` | `MASTER-PROMPT.md` | `ACTIVE` | Aprovado |
+| SKL-000 | `neexus-master` | Agente Master | `5.4.0` | `MASTER-PROMPT.md` | `ACTIVE` | Aprovado |
 | AGT-001 | `ux-architect` | Agente | `1.0.0` | `agents/ux-architect.md` | `ACTIVE` | Aprovado |
 | AGT-002 | `ui-finish-gate-reviewer` | Agente | `1.0.0` | `agents/ui-finish-gate-reviewer.md` | `ACTIVE` | Aprovado |
 | AGT-003 | `security-auditor` | Agente | `1.0.0` | `agents/security-auditor.md` | `ACTIVE` | Aprovado |
@@ -16,6 +16,7 @@
 | AGT-008 | `performance-auditor` | Agente | `1.0.0` | `agents/performance-auditor.md` | `ACTIVE` | Aprovado |
 | AGT-009 | `docs-obsidian-curator` | Agente | `1.0.0` | `agents/docs-obsidian-curator.md` | `ACTIVE` | Aprovado |
 | AGT-010 | `release-manager` | Agente | `1.0.0` | `agents/release-manager.md` | `ACTIVE` | Aprovado |
+| AGT-011 | `catalog-curator` | Agente | `1.0.0` | `agents/catalog-curator.md` | `ACTIVE` | Aprovado |
 | SKL-001 | `multi-tenant-mysql` | Skill | `1.1.0` | `skills/multi-tenant-mysql/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-002 | `theme-engine-5` | Skill | `1.1.0` | `skills/theme-engine-5/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-003 | `hostinger-first-deploy` | Skill | `1.1.0` | `skills/hostinger-first-deploy/SKILL.md` | `ACTIVE` | Aprovado |
@@ -42,3 +43,4 @@
 | SKL-024 | security-audit-gate | Skill | 1.0.0 | skills/security-audit-gate/SKILL.md | ACTIVE | Aprovado |
 | SKL-025 | elease-governance | Skill | 1.0.0 | skills/release-governance/SKILL.md | ACTIVE | Aprovado |
 | SKL-026 | oss-import-curation | Skill | 1.0.0 | skills/oss-import-curation/SKILL.md | ACTIVE | Aprovado |
+| SKL-027 | skill-authoring-neexus | Skill | 1.0.0 | skills/skill-authoring-neexus/SKILL.md | ACTIVE | Aprovado |

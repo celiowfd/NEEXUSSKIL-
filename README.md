@@ -1,4 +1,4 @@
-# NEEXUS — Repositório de Agentes e Skills — 5.3.0
+# NEEXUS — Repositório de Agentes e Skills — 5.4.0
 
 Repositório canônico do Neexus para **agentes e skills** reutilizáveis em projetos com IA. **Escopo atual:** catálogo, governança, validação e distribuição de agentes/skills (sem banco de dados e sem app de produto neste repo).
 
@@ -23,4 +23,4 @@ Repositório canônico do Neexus para **agentes e skills** reutilizáveis em pro
 ## Validação
 `node scripts/validate-registry.mjs` confere registro, versões, links, seções citadas e checksums. Depois de uma alteração revisada, execute com `--write` para atualizar os checksums. Testes do validador: `node --test scripts/validate-registry.test.mjs`.
 
-A versão 5.3.0 é uma base documental. Não representa instalação do ai-memory nem validação de um projeto específico.
+A versão 5.4.0 é uma base documental. Não representa instalação do ai-memory nem validação de um projeto específico.

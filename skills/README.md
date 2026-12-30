@@ -30,3 +30,4 @@ CatÃ¡logo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | SKL-024 | [security-audit-gate](security-audit-gate/SKILL.md) | P1 | Auditoria de segurança baseada em evidência |
 | SKL-025 | [release-governance](release-governance/SKILL.md) | P1 | Governança de release/checksums/gates |
 | SKL-026 | [oss-import-curation](oss-import-curation/SKILL.md) | P1 | Curadoria segura de importação OSS |
+| SKL-027 | [skill-authoring-neexus](skill-authoring-neexus/SKILL.md) | P1 | Criação/normalização de skills no padrão Neexus |

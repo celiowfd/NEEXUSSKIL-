@@ -1,5 +1,5 @@
 # Manifesto
-NEEXUS MASTER DEVELOPMENT ENGINE 5.3.0
+NEEXUS MASTER DEVELOPMENT ENGINE 5.4.0
 
 Pacote documental. AI-Memory não instalado. Deploy e sincronização não executados.
 

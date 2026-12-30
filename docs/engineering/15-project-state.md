@@ -1,4 +1,4 @@
-# 15-project-state — Checkpoint Atual (`NEEXUS SKILL PRIME 5.3.0`)
+# 15-project-state — Checkpoint Atual (`NEEXUS 5.4.0`)
 
 - **Data:** 2026-12-28
 - **Repositório:** `E:\GITHUB\NEEXUSSKIL-` (branch `main`)
@@ -12,8 +12,8 @@
 - `Space_CFWD` permanece externo; branch `feat/f03-auth-guards` contém experimento prévio e não faz parte do escopo do Neexus.
 
 ## Estado do Neexus (agentes/skills)
-- **Agentes:** 10 (`AGT-001`–`010`) ativos no registry.
-- **Skills:** 26 (`SKL-001`–`026`) ativas no registry.
+- **Agentes:** 11 (`AGT-001`–`011`) ativos no registry.
+- **Skills:** 27 (`SKL-001`–`027`) ativas no registry.
 - **Validação:** `node scripts/validate-registry.mjs` PASS; checksums conferidos.
 
 ## Próximo passo objetivo

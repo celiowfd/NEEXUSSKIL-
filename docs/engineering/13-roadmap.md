@@ -1,4 +1,5 @@
 # 13-roadmap — Backlog de Implementação (Ubuntu Gestão V1.0)
+> **Histórico / NÃO aplicável ao escopo atual do Neexus (repo de agentes/skills).** Mantido apenas como referência.
 
 - **F00:** Inventário e Bootstrap (`DONE` / `G00` aprovado)
 - **F01:** Consolidação documental, sync `Space_CFWD`, validação de stack e Circuit Brain (`IN_PROGRESS` -> `G01`)

@@ -1,4 +1,5 @@
 # 01-prd — Ubuntu Gestão V1.0 (GucApp)
+> **Histórico / NÃO aplicável ao escopo atual do Neexus (repo de agentes/skills).** Mantido apenas como referência.
 
 - **Produto:** Ubuntu Gestão V1.0 (`GucApp`)
 - **Tipo:** Plataforma SaaS web multi-tenant para gestão de grupos de capoeira, preparada para comercialização a outras instituições.
