@@ -24,3 +24,4 @@ Este diretório contém a documentação canônica versionada neste workspace. A
 - [space/checkpoint.md](space/checkpoint.md) — Checkpoint Space_CFWD
 - [adr/](adr/) — ADRs (inclui ADR-003 proposto: papel do Space_CFWD)
 - [audits/G01-checklist.md](audits/G01-checklist.md) — checklist G01
+- [space/catalog-top10.md](space/catalog-top10.md) — curadoria top 10 OSS (sem importação)
