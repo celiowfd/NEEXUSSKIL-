@@ -26,3 +26,7 @@ CatÃ¡logo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | `SKL-020` | [android-java-bridge](android-java-bridge/SKILL.md) | P4 | Android Java, Room, WorkManager & Keystore |
 | `SKL-021` | [db-migration-backup](db-migration-backup/SKILL.md) | P4 | MigraÃ§Ãµes expand/contract e teste de restore |
 | `SKL-022` | [wordpress-rest-headless](wordpress-rest-headless/SKILL.md) | P4 | WordPress REST/webhooks sem misturar domÃ­nios |
+| SKL-023 | [pr-audit-gate](pr-audit-gate/SKILL.md) | P1 | Audit de PR/diff com trust boundary |
+| SKL-024 | [security-audit-gate](security-audit-gate/SKILL.md) | P1 | Auditoria de segurança baseada em evidência |
+| SKL-025 | [release-governance](release-governance/SKILL.md) | P1 | Governança de release/checksums/gates |
+| SKL-026 | [oss-import-curation](oss-import-curation/SKILL.md) | P1 | Curadoria segura de importação OSS |

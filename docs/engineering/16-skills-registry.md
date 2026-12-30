@@ -38,3 +38,7 @@
 | SKL-020 | `android-java-bridge` | Skill | `1.0.0` | `skills/android-java-bridge/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-021 | `db-migration-backup` | Skill | `1.0.0` | `skills/db-migration-backup/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-022 | `wordpress-rest-headless` | Skill | `1.0.0` | `skills/wordpress-rest-headless/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-023 | pr-audit-gate | Skill | 1.0.0 | skills/pr-audit-gate/SKILL.md | ACTIVE | Aprovado |
+| SKL-024 | security-audit-gate | Skill | 1.0.0 | skills/security-audit-gate/SKILL.md | ACTIVE | Aprovado |
+| SKL-025 | elease-governance | Skill | 1.0.0 | skills/release-governance/SKILL.md | ACTIVE | Aprovado |
+| SKL-026 | oss-import-curation | Skill | 1.0.0 | skills/oss-import-curation/SKILL.md | ACTIVE | Aprovado |
