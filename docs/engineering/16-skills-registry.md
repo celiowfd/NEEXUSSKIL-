@@ -61,3 +61,6 @@
 | SKL-040 | `webhook-idempotency` | Skill | `1.0.0` | `skills/webhook-idempotency/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-041 | `feature-flag-rollout` | Skill | `1.0.0` | `skills/feature-flag-rollout/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-042 | `data-privacy-lgpd` | Skill | `1.0.0` | `skills/data-privacy-lgpd/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-043 | `accessibility-a11y-check` | Skill | `1.0.0` | `skills/accessibility-a11y-check/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-044 | `performance-web-vitals` | Skill | `1.0.0` | `skills/performance-web-vitals/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-045 | `backup-restore-drill` | Skill | `1.0.0` | `skills/backup-restore-drill/SKILL.md` | `ACTIVE` | Aprovado |

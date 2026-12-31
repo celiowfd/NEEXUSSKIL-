@@ -4,8 +4,8 @@
   "generatedAt": "2026-12-31",
   "counts": {
     "agents": 13,
-    "skills": 43,
-    "total": 56
+    "skills": 46,
+    "total": 59
   },
   "agents": [
     {
@@ -511,6 +511,33 @@
       "type": "Skill",
       "version": "1.0.0",
       "path": "skills/data-privacy-lgpd/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-043",
+      "name": "accessibility-a11y-check",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/accessibility-a11y-check/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-044",
+      "name": "performance-web-vitals",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/performance-web-vitals/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-045",
+      "name": "backup-restore-drill",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/backup-restore-drill/SKILL.md",
       "status": "ACTIVE",
       "notes": "Aprovado"
     }

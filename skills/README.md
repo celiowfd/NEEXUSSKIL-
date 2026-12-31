@@ -46,3 +46,6 @@ Catálogo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | `SKL-040` | [webhook-idempotency](webhook-idempotency/SKILL.md) | P1 | Webhook seguro e idempotente |
 | `SKL-041` | [feature-flag-rollout](feature-flag-rollout/SKILL.md) | P2 | Flags, rollout gradual e kill switch |
 | `SKL-042` | [data-privacy-lgpd](data-privacy-lgpd/SKILL.md) | P1 | Privacidade/LGPD m?nima |
+| `SKL-043` | [accessibility-a11y-check](accessibility-a11y-check/SKILL.md) | P1 | Acessibilidade WCAG b?sica |
+| `SKL-044` | [performance-web-vitals](performance-web-vitals/SKILL.md) | P2 | Web Vitals e or?amento |
+| `SKL-045` | [backup-restore-drill](backup-restore-drill/SKILL.md) | P1 | Backup/restore com RPO/RTO |
