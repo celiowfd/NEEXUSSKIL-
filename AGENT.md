@@ -1,6 +1,6 @@
 ---
 name: neexus-master
-version: 5.4.0
+version: 5.4.1
 description: Orquestrador de curadoria de agentes/skills, governança e evidência (Neexus)
 ---
 # Neexus Master Agent

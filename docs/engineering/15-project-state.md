@@ -1,4 +1,4 @@
-# 15-project-state — Checkpoint Atual (`NEEXUS 5.4.0`)
+# 15-project-state — Checkpoint Atual (`NEEXUS 5.4.1`)
 
 - **Data:** 2026-12-28
 - **Repositório:** `E:\GITHUB\NEEXUSSKIL-` (branch `main`)

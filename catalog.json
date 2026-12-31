@@ -1,6 +1,6 @@
 {
   "name": "neexus",
-  "version": "5.4.0",
+  "version": "5.4.1",
   "generatedAt": "2026-12-31",
   "counts": {
     "agents": 13,
@@ -131,7 +131,7 @@
       "id": "SKL-000",
       "name": "neexus-master",
       "type": "Agente Master",
-      "version": "5.4.0",
+      "version": "5.4.1",
       "path": "MASTER-PROMPT.md",
       "status": "ACTIVE",
       "notes": "Aprovado"

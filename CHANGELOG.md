@@ -1,4 +1,10 @@
 # Changelog
+## 5.4.1
+- Catálogo expandido para 13 agentes e 51 skills (+SKL-000 template).
+- Adicionado `catalog.json` e `generate-catalog --check` integrado ao validador.
+- Novas skills de segurança, operação, frontend, dados e governança.
+- Release notes: `docs/engineering/release-notes-5.4.1.md`.
+
 ## 5.4.0
 - Neexus reposicionado como **repositório de agentes e skills** (sem DB/app/produto no escopo).
 - Agentes normalizados (template padrão) e adicionado `catalog-curator` (AGT-011).

@@ -1,4 +1,4 @@
-# NEEXUS — Repositório de Agentes e Skills — 5.4.0
+# NEEXUS — Repositório de Agentes e Skills — 5.4.1
 
 Repositório canônico do Neexus para **agentes e skills** reutilizáveis em projetos com IA. **Escopo atual:** catálogo, governança, validação e distribuição de agentes/skills (sem banco de dados e sem app de produto neste repo).
 
