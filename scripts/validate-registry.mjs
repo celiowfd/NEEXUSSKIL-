@@ -144,6 +144,17 @@ if (!write) {
   }
 }
 
+// 7. Catalog manifest
+try {
+  const { spawnSync } = await import("node:child_process");
+  const args = [abs("scripts/generate-catalog.mjs")];
+  if (!write) args.push("--check");
+  const r = spawnSync(process.execPath, args, { cwd: root, encoding: "utf8" });
+  if (r.status !== 0) errors.push(`Catalog: ${(r.stderr || r.stdout || "desatualizado").trim()}`);
+} catch (e) {
+  errors.push(`Catalog: falha ao validar (${e.message})`);
+}
+
 if (errors.length > 0) {
   console.error(`${errors.length} problema(s) encontrado(s):\n- ${errors.join("\n- ")}`);
   if (errors.some((e) => e.startsWith("Checksum"))) {

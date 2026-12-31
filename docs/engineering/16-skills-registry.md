@@ -54,3 +54,5 @@
 | SKL-033 | `nextjs-h1-hardening` | Skill | `1.0.0` | `skills/nextjs-h1-hardening/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-034 | `open-source-bootstrap` | Skill | `1.0.0` | `skills/open-source-bootstrap/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-035 | `ci-quality-gates` | Skill | `1.0.0` | `skills/ci-quality-gates/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-036 | `security-headers-csp` | Skill | `1.0.0` | `skills/security-headers-csp/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-037 | `supabase-rls-multitenant` | Skill | `1.0.0` | `skills/supabase-rls-multitenant/SKILL.md` | `ACTIVE` | Aprovado |

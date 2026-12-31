@@ -39,3 +39,5 @@ Catálogo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | `SKL-033` | [nextjs-h1-hardening](nextjs-h1-hardening/SKILL.md) | P2 | Hardening Next.js/H1 |
 | `SKL-034` | [open-source-bootstrap](open-source-bootstrap/SKILL.md) | P1 | Bootstrap de projeto a partir de base OSS |
 | `SKL-035` | [ci-quality-gates](ci-quality-gates/SKILL.md) | P1 | Gates local/CI com evid?ncia |
+| `SKL-036` | [security-headers-csp](security-headers-csp/SKILL.md) | P1 | Headers/CSP/cookies/CORS |
+| `SKL-037` | [supabase-rls-multitenant](supabase-rls-multitenant/SKILL.md) | P2 | RLS multi-tenant (Supabase/Postgres) |
