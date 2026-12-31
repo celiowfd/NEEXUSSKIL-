@@ -1,0 +1,455 @@
+{
+  "name": "neexus",
+  "version": "5.4.0",
+  "generatedAt": "2026-12-31",
+  "counts": {
+    "agents": 13,
+    "skills": 36,
+    "total": 49
+  },
+  "agents": [
+    {
+      "id": "AGT-001",
+      "name": "ux-architect",
+      "type": "Agente",
+      "version": "1.0.0",
+      "path": "agents/ux-architect.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "AGT-002",
+      "name": "ui-finish-gate-reviewer",
+      "type": "Agente",
+      "version": "1.0.0",
+      "path": "agents/ui-finish-gate-reviewer.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "AGT-003",
+      "name": "security-auditor",
+      "type": "Agente",
+      "version": "1.0.0",
+      "path": "agents/security-auditor.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "AGT-004",
+      "name": "backend-architect",
+      "type": "Agente",
+      "version": "1.0.0",
+      "path": "agents/backend-architect.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "AGT-005",
+      "name": "qa-double-green",
+      "type": "Agente",
+      "version": "1.0.0",
+      "path": "agents/qa-double-green.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "AGT-006",
+      "name": "hostinger-deploy-specialist",
+      "type": "Agente",
+      "version": "1.0.0",
+      "path": "agents/hostinger-deploy-specialist.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "AGT-007",
+      "name": "database-mysql-architect",
+      "type": "Agente",
+      "version": "1.0.0",
+      "path": "agents/database-mysql-architect.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "AGT-008",
+      "name": "performance-auditor",
+      "type": "Agente",
+      "version": "1.0.0",
+      "path": "agents/performance-auditor.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "AGT-009",
+      "name": "docs-obsidian-curator",
+      "type": "Agente",
+      "version": "1.0.0",
+      "path": "agents/docs-obsidian-curator.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "AGT-010",
+      "name": "release-manager",
+      "type": "Agente",
+      "version": "1.0.0",
+      "path": "agents/release-manager.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "AGT-011",
+      "name": "catalog-curator",
+      "type": "Agente",
+      "version": "1.0.0",
+      "path": "agents/catalog-curator.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "AGT-012",
+      "name": "frontend-design-specialist",
+      "type": "Agente",
+      "version": "1.0.0",
+      "path": "agents/frontend-design-specialist.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "AGT-014",
+      "name": "qa-automation",
+      "type": "Agente",
+      "version": "1.0.0",
+      "path": "agents/qa-automation.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    }
+  ],
+  "skills": [
+    {
+      "id": "SKL-000",
+      "name": "neexus-master",
+      "type": "Agente Master",
+      "version": "5.4.0",
+      "path": "MASTER-PROMPT.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-001",
+      "name": "multi-tenant-mysql",
+      "type": "Skill",
+      "version": "1.1.0",
+      "path": "skills/multi-tenant-mysql/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-002",
+      "name": "theme-engine-5",
+      "type": "Skill",
+      "version": "1.1.0",
+      "path": "skills/theme-engine-5/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-003",
+      "name": "hostinger-first-deploy",
+      "type": "Skill",
+      "version": "1.1.0",
+      "path": "skills/hostinger-first-deploy/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-004",
+      "name": "code-review-akita",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/code-review-akita/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-005",
+      "name": "playwright-e2e-wcag",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/playwright-e2e-wcag/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-006",
+      "name": "obsidian-circuit-sync",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/obsidian-circuit-sync/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-007",
+      "name": "shadcn-tailwind-ui",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/shadcn-tailwind-ui/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-008",
+      "name": "ux-states-and-a11y",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/ux-states-and-a11y/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-009",
+      "name": "motion-microinteractions",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/motion-microinteractions/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-010",
+      "name": "auth-oidc-session",
+      "type": "Skill",
+      "version": "1.1.0",
+      "path": "skills/auth-oidc-session/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-011",
+      "name": "hybrid-billing-idempotency",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/hybrid-billing-idempotency/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-012",
+      "name": "lgpd-audit-trail",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/lgpd-audit-trail/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-013",
+      "name": "ci-cd-github-actions",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/ci-cd-github-actions/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-014",
+      "name": "docker-vps-h2",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/docker-vps-h2/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-015",
+      "name": "api-contract-openapi",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/api-contract-openapi/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-016",
+      "name": "tdd-red-green-refactor",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/tdd-red-green-refactor/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-017",
+      "name": "ai-prompt-safety",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/ai-prompt-safety/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-018",
+      "name": "agent-orchestration-swarm",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/agent-orchestration-swarm/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-019",
+      "name": "pwa-offline-sync",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/pwa-offline-sync/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-020",
+      "name": "android-java-bridge",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/android-java-bridge/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-021",
+      "name": "db-migration-backup",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/db-migration-backup/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-022",
+      "name": "wordpress-rest-headless",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/wordpress-rest-headless/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-023",
+      "name": "pr-audit-gate",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/pr-audit-gate/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-024",
+      "name": "security-audit-gate",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/security-audit-gate/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-025",
+      "name": "release-governance",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/release-governance/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-026",
+      "name": "oss-import-curation",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/oss-import-curation/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-027",
+      "name": "skill-authoring-neexus",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/skill-authoring-neexus/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-028",
+      "name": "dashboard-crud-scaffold",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/dashboard-crud-scaffold/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-029",
+      "name": "git-worktrees-lanes",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/git-worktrees-lanes/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-030",
+      "name": "api-error-observability",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/api-error-observability/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-031",
+      "name": "db-schema-migration-safe",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/db-schema-migration-safe/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-032",
+      "name": "frontend-form-table-patterns",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/frontend-form-table-patterns/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-033",
+      "name": "nextjs-h1-hardening",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/nextjs-h1-hardening/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-034",
+      "name": "open-source-bootstrap",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/open-source-bootstrap/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-035",
+      "name": "ci-quality-gates",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/ci-quality-gates/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    }
+  ]
+}
