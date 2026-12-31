@@ -4,8 +4,8 @@
   "generatedAt": "2026-12-31",
   "counts": {
     "agents": 13,
-    "skills": 46,
-    "total": 59
+    "skills": 49,
+    "total": 62
   },
   "agents": [
     {
@@ -538,6 +538,33 @@
       "type": "Skill",
       "version": "1.0.0",
       "path": "skills/backup-restore-drill/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-046",
+      "name": "dependency-upgrade-safe",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/dependency-upgrade-safe/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-047",
+      "name": "secrets-env-management",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/secrets-env-management/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-048",
+      "name": "tech-debt-triage",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/tech-debt-triage/SKILL.md",
       "status": "ACTIVE",
       "notes": "Aprovado"
     }

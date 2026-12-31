@@ -64,3 +64,6 @@
 | SKL-043 | `accessibility-a11y-check` | Skill | `1.0.0` | `skills/accessibility-a11y-check/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-044 | `performance-web-vitals` | Skill | `1.0.0` | `skills/performance-web-vitals/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-045 | `backup-restore-drill` | Skill | `1.0.0` | `skills/backup-restore-drill/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-046 | `dependency-upgrade-safe` | Skill | `1.0.0` | `skills/dependency-upgrade-safe/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-047 | `secrets-env-management` | Skill | `1.0.0` | `skills/secrets-env-management/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-048 | `tech-debt-triage` | Skill | `1.0.0` | `skills/tech-debt-triage/SKILL.md` | `ACTIVE` | Aprovado |

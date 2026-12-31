@@ -49,3 +49,6 @@ Catálogo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | `SKL-043` | [accessibility-a11y-check](accessibility-a11y-check/SKILL.md) | P1 | Acessibilidade WCAG b?sica |
 | `SKL-044` | [performance-web-vitals](performance-web-vitals/SKILL.md) | P2 | Web Vitals e or?amento |
 | `SKL-045` | [backup-restore-drill](backup-restore-drill/SKILL.md) | P1 | Backup/restore com RPO/RTO |
+| `SKL-046` | [dependency-upgrade-safe](dependency-upgrade-safe/SKILL.md) | P1 | Upgrade seguro de depend?ncias |
+| `SKL-047` | [secrets-env-management](secrets-env-management/SKILL.md) | P1 | Segredos/env/rota??o |
+| `SKL-048` | [tech-debt-triage](tech-debt-triage/SKILL.md) | P2 | Triagem de d?vida t?cnica |
