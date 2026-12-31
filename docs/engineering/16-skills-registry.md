@@ -18,6 +18,7 @@
 | AGT-010 | `release-manager` | Agente | `1.0.0` | `agents/release-manager.md` | `ACTIVE` | Aprovado |
 | AGT-011 | `catalog-curator` | Agente | `1.0.0` | `agents/catalog-curator.md` | `ACTIVE` | Aprovado |
 | AGT-012 | `frontend-design-specialist` | Agente | `1.0.0` | `agents/frontend-design-specialist.md` | `ACTIVE` | Aprovado |
+| AGT-014 | `qa-automation` | Agente | `1.0.0` | `agents/qa-automation.md` | `ACTIVE` | Aprovado |
 | SKL-001 | `multi-tenant-mysql` | Skill | `1.1.0` | `skills/multi-tenant-mysql/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-002 | `theme-engine-5` | Skill | `1.1.0` | `skills/theme-engine-5/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-003 | `hostinger-first-deploy` | Skill | `1.1.0` | `skills/hostinger-first-deploy/SKILL.md` | `ACTIVE` | Aprovado |

@@ -16,3 +16,4 @@ Catálogo de agentes do Neexus (repo de agentes e skills). Especializações (DB
 | `AGT-010` | `release-manager` | [release-manager.md](release-manager.md) | `F10`–`F11` (SemVer, `SHA256SUMS`, tags e releases) |
 | AGT-011 | catalog-curator | [catalog-curator.md](catalog-curator.md) | Curadoria de cat�logo, importa��o OSS, registry/checksums |
 | `AGT-012` | `frontend-design-specialist` | [frontend-design-specialist.md](frontend-design-specialist.md) | UI dashboard, componentes e estados |
+| `AGT-014` | `qa-automation` | [qa-automation.md](qa-automation.md) | Testes e evid?ncia de qualidade |
