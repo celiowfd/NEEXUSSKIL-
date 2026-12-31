@@ -46,3 +46,6 @@
 | SKL-027 | skill-authoring-neexus | Skill | 1.0.0 | skills/skill-authoring-neexus/SKILL.md | ACTIVE | Aprovado |
 | SKL-028 | dashboard-crud-scaffold | Skill | 1.0.0 | skills/dashboard-crud-scaffold/SKILL.md | ACTIVE | Aprovado |
 | SKL-029 | git-worktrees-lanes | Skill | 1.0.0 | skills/git-worktrees-lanes/SKILL.md | ACTIVE | Aprovado |
+| SKL-030 | pi-error-observability | Skill | 1.0.0 | skills/api-error-observability/SKILL.md | ACTIVE | Aprovado |
+| SKL-031 | db-schema-migration-safe | Skill | 1.0.0 | skills/db-schema-migration-safe/SKILL.md | ACTIVE | Aprovado |
+| SKL-032 | rontend-form-table-patterns | Skill | 1.0.0 | skills/frontend-form-table-patterns/SKILL.md | ACTIVE | Aprovado |

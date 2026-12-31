@@ -33,3 +33,6 @@ Catálogo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | SKL-027 | [skill-authoring-neexus](skill-authoring-neexus/SKILL.md) | P1 | Cria��o/normaliza��o de skills no padr�o Neexus |
 | SKL-028 | [dashboard-crud-scaffold](dashboard-crud-scaffold/SKILL.md) | P2 | Scaffold CRUD dashboard (Next/shadcn/TanStack/Zod) |
 | SKL-029 | [git-worktrees-lanes](git-worktrees-lanes/SKILL.md) | P2 | Worktrees/lanes seguras para trabalho paralelo |
+| SKL-030 | [api-error-observability](api-error-observability/SKILL.md) | P2 | Erros/logs/request-id/healthcheck |
+| SKL-031 | [db-schema-migration-safe](db-schema-migration-safe/SKILL.md) | P2 | Migrations expand/contract/rollback |
+| SKL-032 | [frontend-form-table-patterns](frontend-form-table-patterns/SKILL.md) | P2 | RHF+Zod+TanStack Table patterns |
