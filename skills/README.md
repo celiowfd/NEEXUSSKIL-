@@ -41,3 +41,6 @@ Catálogo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | `SKL-035` | [ci-quality-gates](ci-quality-gates/SKILL.md) | P1 | Gates local/CI com evid?ncia |
 | `SKL-036` | [security-headers-csp](security-headers-csp/SKILL.md) | P1 | Headers/CSP/cookies/CORS |
 | `SKL-037` | [supabase-rls-multitenant](supabase-rls-multitenant/SKILL.md) | P2 | RLS multi-tenant (Supabase/Postgres) |
+| `SKL-038` | [docker-h2-deploy](docker-h2-deploy/SKILL.md) | P2 | Deploy Docker/VPS H2 com rollback |
+| `SKL-039` | [incident-runbook](incident-runbook/SKILL.md) | P1 | Triagem/mitiga??o/postmortem |
+| `SKL-040` | [webhook-idempotency](webhook-idempotency/SKILL.md) | P1 | Webhook seguro e idempotente |

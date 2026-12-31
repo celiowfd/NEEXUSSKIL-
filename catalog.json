@@ -4,8 +4,8 @@
   "generatedAt": "2026-12-31",
   "counts": {
     "agents": 13,
-    "skills": 38,
-    "total": 51
+    "skills": 41,
+    "total": 54
   },
   "agents": [
     {
@@ -466,6 +466,33 @@
       "type": "Skill",
       "version": "1.0.0",
       "path": "skills/supabase-rls-multitenant/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-038",
+      "name": "docker-h2-deploy",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/docker-h2-deploy/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-039",
+      "name": "incident-runbook",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/incident-runbook/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-040",
+      "name": "webhook-idempotency",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/webhook-idempotency/SKILL.md",
       "status": "ACTIVE",
       "notes": "Aprovado"
     }

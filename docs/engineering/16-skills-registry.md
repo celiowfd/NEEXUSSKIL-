@@ -56,3 +56,6 @@
 | SKL-035 | `ci-quality-gates` | Skill | `1.0.0` | `skills/ci-quality-gates/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-036 | `security-headers-csp` | Skill | `1.0.0` | `skills/security-headers-csp/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-037 | `supabase-rls-multitenant` | Skill | `1.0.0` | `skills/supabase-rls-multitenant/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-038 | `docker-h2-deploy` | Skill | `1.0.0` | `skills/docker-h2-deploy/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-039 | `incident-runbook` | Skill | `1.0.0` | `skills/incident-runbook/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-040 | `webhook-idempotency` | Skill | `1.0.0` | `skills/webhook-idempotency/SKILL.md` | `ACTIVE` | Aprovado |
