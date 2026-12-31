@@ -69,3 +69,4 @@
 | SKL-048 | `tech-debt-triage` | Skill | `1.0.0` | `skills/tech-debt-triage/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-049 | `api-rate-limiting` | Skill | `1.0.0` | `skills/api-rate-limiting/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-050 | `caching-cdn-strategy` | Skill | `1.0.0` | `skills/caching-cdn-strategy/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-051 | `error-boundary-ux` | Skill | `1.0.0` | `skills/error-boundary-ux/SKILL.md` | `ACTIVE` | Aprovado |

@@ -54,3 +54,4 @@ Catálogo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | `SKL-048` | [tech-debt-triage](tech-debt-triage/SKILL.md) | P2 | Triagem de d?vida t?cnica |
 | `SKL-049` | [api-rate-limiting](api-rate-limiting/SKILL.md) | P1 | Rate limit/throttling/429 |
 | `SKL-050` | [caching-cdn-strategy](caching-cdn-strategy/SKILL.md) | P2 | Cache/CDN/invalida??o segura |
+| `SKL-051` | [error-boundary-ux](error-boundary-ux/SKILL.md) | P2 | Error boundaries e fallback UX |

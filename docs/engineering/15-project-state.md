@@ -13,7 +13,7 @@
 
 ## Estado do Neexus (agentes/skills)
 - **Agentes:** 13 ativos no registry (AGT-001-AGT-012, AGT-014).
-- **Skills:** 50 (`SKL-001`-`SKL-050`) ativas no registry.
+- **Skills:** 51 (`SKL-001`-`SKL-051`) ativas no registry.
 - **Validação:** `node scripts/validate-registry.mjs` PASS; checksums conferidos.
 
 ## Próximo passo objetivo

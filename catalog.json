@@ -4,8 +4,8 @@
   "generatedAt": "2026-12-31",
   "counts": {
     "agents": 13,
-    "skills": 51,
-    "total": 64
+    "skills": 52,
+    "total": 65
   },
   "agents": [
     {
@@ -583,6 +583,15 @@
       "type": "Skill",
       "version": "1.0.0",
       "path": "skills/caching-cdn-strategy/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-051",
+      "name": "error-boundary-ux",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/error-boundary-ux/SKILL.md",
       "status": "ACTIVE",
       "notes": "Aprovado"
     }
