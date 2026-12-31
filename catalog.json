@@ -4,8 +4,8 @@
   "generatedAt": "2026-12-31",
   "counts": {
     "agents": 13,
-    "skills": 55,
-    "total": 68
+    "skills": 58,
+    "total": 71
   },
   "agents": [
     {
@@ -619,6 +619,33 @@
       "type": "Skill",
       "version": "1.0.0",
       "path": "skills/i18n-localization/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-055",
+      "name": "search-indexing",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/search-indexing/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-056",
+      "name": "pdf-report-export",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/pdf-report-export/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-057",
+      "name": "background-jobs-queue",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/background-jobs-queue/SKILL.md",
       "status": "ACTIVE",
       "notes": "Aprovado"
     }

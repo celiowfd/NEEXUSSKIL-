@@ -58,3 +58,6 @@ Catálogo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | `SKL-052` | [file-upload-safe](file-upload-safe/SKILL.md) | P1 | Upload seguro e acesso controlado |
 | `SKL-053` | [email-transactional](email-transactional/SKILL.md) | P2 | E-mail transacional confi?vel |
 | `SKL-054` | [i18n-localization](i18n-localization/SKILL.md) | P2 | i18n/locale/fallback |
+| `SKL-055` | [search-indexing](search-indexing/SKILL.md) | P2 | Busca/indexa??o segura |
+| `SKL-056` | [pdf-report-export](pdf-report-export/SKILL.md) | P2 | Exporta??o PDF/relat?rios |
+| `SKL-057` | [background-jobs-queue](background-jobs-queue/SKILL.md) | P1 | Jobs/filas/retry/idempot?ncia |

@@ -73,3 +73,6 @@
 | SKL-052 | `file-upload-safe` | Skill | `1.0.0` | `skills/file-upload-safe/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-053 | `email-transactional` | Skill | `1.0.0` | `skills/email-transactional/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-054 | `i18n-localization` | Skill | `1.0.0` | `skills/i18n-localization/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-055 | `search-indexing` | Skill | `1.0.0` | `skills/search-indexing/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-056 | `pdf-report-export` | Skill | `1.0.0` | `skills/pdf-report-export/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-057 | `background-jobs-queue` | Skill | `1.0.0` | `skills/background-jobs-queue/SKILL.md` | `ACTIVE` | Aprovado |
