@@ -55,3 +55,6 @@ Catálogo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | `SKL-049` | [api-rate-limiting](api-rate-limiting/SKILL.md) | P1 | Rate limit/throttling/429 |
 | `SKL-050` | [caching-cdn-strategy](caching-cdn-strategy/SKILL.md) | P2 | Cache/CDN/invalida??o segura |
 | `SKL-051` | [error-boundary-ux](error-boundary-ux/SKILL.md) | P2 | Error boundaries e fallback UX |
+| `SKL-052` | [file-upload-safe](file-upload-safe/SKILL.md) | P1 | Upload seguro e acesso controlado |
+| `SKL-053` | [email-transactional](email-transactional/SKILL.md) | P2 | E-mail transacional confi?vel |
+| `SKL-054` | [i18n-localization](i18n-localization/SKILL.md) | P2 | i18n/locale/fallback |

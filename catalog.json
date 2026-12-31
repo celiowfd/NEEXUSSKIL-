@@ -4,8 +4,8 @@
   "generatedAt": "2026-12-31",
   "counts": {
     "agents": 13,
-    "skills": 52,
-    "total": 65
+    "skills": 55,
+    "total": 68
   },
   "agents": [
     {
@@ -592,6 +592,33 @@
       "type": "Skill",
       "version": "1.0.0",
       "path": "skills/error-boundary-ux/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-052",
+      "name": "file-upload-safe",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/file-upload-safe/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-053",
+      "name": "email-transactional",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/email-transactional/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-054",
+      "name": "i18n-localization",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/i18n-localization/SKILL.md",
       "status": "ACTIVE",
       "notes": "Aprovado"
     }

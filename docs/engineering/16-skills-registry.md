@@ -70,3 +70,6 @@
 | SKL-049 | `api-rate-limiting` | Skill | `1.0.0` | `skills/api-rate-limiting/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-050 | `caching-cdn-strategy` | Skill | `1.0.0` | `skills/caching-cdn-strategy/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-051 | `error-boundary-ux` | Skill | `1.0.0` | `skills/error-boundary-ux/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-052 | `file-upload-safe` | Skill | `1.0.0` | `skills/file-upload-safe/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-053 | `email-transactional` | Skill | `1.0.0` | `skills/email-transactional/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-054 | `i18n-localization` | Skill | `1.0.0` | `skills/i18n-localization/SKILL.md` | `ACTIVE` | Aprovado |
