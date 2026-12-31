@@ -8,3 +8,4 @@ Copie e preencha; linhas vazias são modelos, não evidências. Use NOT_RUN até
 
 ## Space/engenharia
 - [adoption-plan.md](adoption-plan.md), [approval.md](approval.md), [benchmarks.md](benchmarks.md), [catalog.md](catalog.md), [checkpoint.md](checkpoint.md), [coverage.md](coverage.md), [findings.md](findings.md), [inventory.md](inventory.md), [repo-report.md](repo-report.md), [sources.md](sources.md), [sync-receipt.md](sync-receipt.md), [ADR-TEMPLATE.md](ADR-TEMPLATE.md), [SESSION-TEMPLATE.md](SESSION-TEMPLATE.md)
+- [project-base/README.md](project-base/README.md) — estrutura mínima de projeto

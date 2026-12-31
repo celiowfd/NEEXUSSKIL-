@@ -27,7 +27,9 @@ CatÃ¡logo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | `SKL-021` | [db-migration-backup](db-migration-backup/SKILL.md) | P4 | MigraÃ§Ãµes expand/contract e teste de restore |
 | `SKL-022` | [wordpress-rest-headless](wordpress-rest-headless/SKILL.md) | P4 | WordPress REST/webhooks sem misturar domÃ­nios |
 | SKL-023 | [pr-audit-gate](pr-audit-gate/SKILL.md) | P1 | Audit de PR/diff com trust boundary |
-| SKL-024 | [security-audit-gate](security-audit-gate/SKILL.md) | P1 | Auditoria de segurança baseada em evidência |
-| SKL-025 | [release-governance](release-governance/SKILL.md) | P1 | Governança de release/checksums/gates |
-| SKL-026 | [oss-import-curation](oss-import-curation/SKILL.md) | P1 | Curadoria segura de importação OSS |
-| SKL-027 | [skill-authoring-neexus](skill-authoring-neexus/SKILL.md) | P1 | Criação/normalização de skills no padrão Neexus |
+| SKL-024 | [security-audit-gate](security-audit-gate/SKILL.md) | P1 | Auditoria de seguranï¿½a baseada em evidï¿½ncia |
+| SKL-025 | [release-governance](release-governance/SKILL.md) | P1 | Governanï¿½a de release/checksums/gates |
+| SKL-026 | [oss-import-curation](oss-import-curation/SKILL.md) | P1 | Curadoria segura de importaï¿½ï¿½o OSS |
+| SKL-027 | [skill-authoring-neexus](skill-authoring-neexus/SKILL.md) | P1 | Criaï¿½ï¿½o/normalizaï¿½ï¿½o de skills no padrï¿½o Neexus |
+| SKL-028 | [dashboard-crud-scaffold](dashboard-crud-scaffold/SKILL.md) | P2 | Scaffold CRUD dashboard (Next/shadcn/TanStack/Zod) |
+| SKL-029 | [git-worktrees-lanes](git-worktrees-lanes/SKILL.md) | P2 | Worktrees/lanes seguras para trabalho paralelo |

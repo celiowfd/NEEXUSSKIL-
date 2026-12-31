@@ -44,3 +44,5 @@
 | SKL-025 | elease-governance | Skill | 1.0.0 | skills/release-governance/SKILL.md | ACTIVE | Aprovado |
 | SKL-026 | oss-import-curation | Skill | 1.0.0 | skills/oss-import-curation/SKILL.md | ACTIVE | Aprovado |
 | SKL-027 | skill-authoring-neexus | Skill | 1.0.0 | skills/skill-authoring-neexus/SKILL.md | ACTIVE | Aprovado |
+| SKL-028 | dashboard-crud-scaffold | Skill | 1.0.0 | skills/dashboard-crud-scaffold/SKILL.md | ACTIVE | Aprovado |
+| SKL-029 | git-worktrees-lanes | Skill | 1.0.0 | skills/git-worktrees-lanes/SKILL.md | ACTIVE | Aprovado |
