@@ -4,8 +4,8 @@
   "generatedAt": "2026-12-31",
   "counts": {
     "agents": 13,
-    "skills": 49,
-    "total": 62
+    "skills": 50,
+    "total": 63
   },
   "agents": [
     {
@@ -565,6 +565,15 @@
       "type": "Skill",
       "version": "1.0.0",
       "path": "skills/tech-debt-triage/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-049",
+      "name": "api-rate-limiting",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/api-rate-limiting/SKILL.md",
       "status": "ACTIVE",
       "notes": "Aprovado"
     }

@@ -67,3 +67,4 @@
 | SKL-046 | `dependency-upgrade-safe` | Skill | `1.0.0` | `skills/dependency-upgrade-safe/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-047 | `secrets-env-management` | Skill | `1.0.0` | `skills/secrets-env-management/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-048 | `tech-debt-triage` | Skill | `1.0.0` | `skills/tech-debt-triage/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-049 | `api-rate-limiting` | Skill | `1.0.0` | `skills/api-rate-limiting/SKILL.md` | `ACTIVE` | Aprovado |
