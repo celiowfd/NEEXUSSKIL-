@@ -4,8 +4,8 @@
   "generatedAt": "2026-12-31",
   "counts": {
     "agents": 13,
-    "skills": 41,
-    "total": 54
+    "skills": 43,
+    "total": 56
   },
   "agents": [
     {
@@ -493,6 +493,24 @@
       "type": "Skill",
       "version": "1.0.0",
       "path": "skills/webhook-idempotency/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-041",
+      "name": "feature-flag-rollout",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/feature-flag-rollout/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-042",
+      "name": "data-privacy-lgpd",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/data-privacy-lgpd/SKILL.md",
       "status": "ACTIVE",
       "notes": "Aprovado"
     }

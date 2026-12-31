@@ -59,3 +59,5 @@
 | SKL-038 | `docker-h2-deploy` | Skill | `1.0.0` | `skills/docker-h2-deploy/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-039 | `incident-runbook` | Skill | `1.0.0` | `skills/incident-runbook/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-040 | `webhook-idempotency` | Skill | `1.0.0` | `skills/webhook-idempotency/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-041 | `feature-flag-rollout` | Skill | `1.0.0` | `skills/feature-flag-rollout/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-042 | `data-privacy-lgpd` | Skill | `1.0.0` | `skills/data-privacy-lgpd/SKILL.md` | `ACTIVE` | Aprovado |

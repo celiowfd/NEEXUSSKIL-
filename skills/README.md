@@ -44,3 +44,5 @@ Catálogo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | `SKL-038` | [docker-h2-deploy](docker-h2-deploy/SKILL.md) | P2 | Deploy Docker/VPS H2 com rollback |
 | `SKL-039` | [incident-runbook](incident-runbook/SKILL.md) | P1 | Triagem/mitiga??o/postmortem |
 | `SKL-040` | [webhook-idempotency](webhook-idempotency/SKILL.md) | P1 | Webhook seguro e idempotente |
+| `SKL-041` | [feature-flag-rollout](feature-flag-rollout/SKILL.md) | P2 | Flags, rollout gradual e kill switch |
+| `SKL-042` | [data-privacy-lgpd](data-privacy-lgpd/SKILL.md) | P1 | Privacidade/LGPD m?nima |
