@@ -4,8 +4,8 @@
   "generatedAt": "2026-12-31",
   "counts": {
     "agents": 13,
-    "skills": 50,
-    "total": 63
+    "skills": 51,
+    "total": 64
   },
   "agents": [
     {
@@ -574,6 +574,15 @@
       "type": "Skill",
       "version": "1.0.0",
       "path": "skills/api-rate-limiting/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-050",
+      "name": "caching-cdn-strategy",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/caching-cdn-strategy/SKILL.md",
       "status": "ACTIVE",
       "notes": "Aprovado"
     }
