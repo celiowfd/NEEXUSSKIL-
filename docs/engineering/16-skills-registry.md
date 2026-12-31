@@ -52,3 +52,4 @@
 | SKL-032 | `frontend-form-table-patterns` | Skill | `1.0.0` | `skills/frontend-form-table-patterns/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-033 | `nextjs-h1-hardening` | Skill | `1.0.0` | `skills/nextjs-h1-hardening/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-034 | `open-source-bootstrap` | Skill | `1.0.0` | `skills/open-source-bootstrap/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-035 | `ci-quality-gates` | Skill | `1.0.0` | `skills/ci-quality-gates/SKILL.md` | `ACTIVE` | Aprovado |

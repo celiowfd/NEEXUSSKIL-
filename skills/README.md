@@ -38,3 +38,4 @@ Catálogo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | SKL-032 | [frontend-form-table-patterns](frontend-form-table-patterns/SKILL.md) | P2 | RHF+Zod+TanStack Table patterns |
 | `SKL-033` | [nextjs-h1-hardening](nextjs-h1-hardening/SKILL.md) | P2 | Hardening Next.js/H1 |
 | `SKL-034` | [open-source-bootstrap](open-source-bootstrap/SKILL.md) | P1 | Bootstrap de projeto a partir de base OSS |
+| `SKL-035` | [ci-quality-gates](ci-quality-gates/SKILL.md) | P1 | Gates local/CI com evid?ncia |
