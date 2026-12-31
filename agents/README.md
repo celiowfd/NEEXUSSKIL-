@@ -14,4 +14,5 @@ Catálogo de agentes do Neexus (repo de agentes e skills). Especializações (DB
 | `AGT-008` | `performance-auditor` | [performance-auditor.md](performance-auditor.md) | `F05`–`F09` (limites `H1` 120s, N+1, Web Vitals) |
 | `AGT-009` | `docs-obsidian-curator` | [docs-obsidian-curator.md](docs-obsidian-curator.md) | `F00`–`F11` (curadoria, registry, Obsidian sync) |
 | `AGT-010` | `release-manager` | [release-manager.md](release-manager.md) | `F10`–`F11` (SemVer, `SHA256SUMS`, tags e releases) |
-| AGT-011 | catalog-curator | [catalog-curator.md](catalog-curator.md) | Curadoria de cat�logo, importa��o OSS, registry/checksums |
+| AGT-011 | catalog-curator | [catalog-curator.md](catalog-curator.md) | Curadoria de cat�logo, importa��o OSS, registry/checksums |
+| `AGT-012` | `frontend-design-specialist` | [frontend-design-specialist.md](frontend-design-specialist.md) | UI dashboard, componentes e estados |

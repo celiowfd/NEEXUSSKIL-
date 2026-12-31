@@ -12,8 +12,8 @@
 - `Space_CFWD` permanece externo; branch `feat/f03-auth-guards` contém experimento prévio e não faz parte do escopo do Neexus.
 
 ## Estado do Neexus (agentes/skills)
-- **Agentes:** 11 (`AGT-001`–`011`) ativos no registry.
-- **Skills:** 27 (`SKL-001`–`027`) ativas no registry.
+- **Agentes:** 12 (AGT-001-AGT-012) ativos no registry.
+- **Skills:** 34 (SKL-001-SKL-034) ativas no registry.
 - **Validação:** `node scripts/validate-registry.mjs` PASS; checksums conferidos.
 
 ## Próximo passo objetivo

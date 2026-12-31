@@ -17,6 +17,7 @@
 | AGT-009 | `docs-obsidian-curator` | Agente | `1.0.0` | `agents/docs-obsidian-curator.md` | `ACTIVE` | Aprovado |
 | AGT-010 | `release-manager` | Agente | `1.0.0` | `agents/release-manager.md` | `ACTIVE` | Aprovado |
 | AGT-011 | `catalog-curator` | Agente | `1.0.0` | `agents/catalog-curator.md` | `ACTIVE` | Aprovado |
+| AGT-012 | `frontend-design-specialist` | Agente | `1.0.0` | `agents/frontend-design-specialist.md` | `ACTIVE` | Aprovado |
 | SKL-001 | `multi-tenant-mysql` | Skill | `1.1.0` | `skills/multi-tenant-mysql/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-002 | `theme-engine-5` | Skill | `1.1.0` | `skills/theme-engine-5/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-003 | `hostinger-first-deploy` | Skill | `1.1.0` | `skills/hostinger-first-deploy/SKILL.md` | `ACTIVE` | Aprovado |
@@ -39,13 +40,15 @@
 | SKL-020 | `android-java-bridge` | Skill | `1.0.0` | `skills/android-java-bridge/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-021 | `db-migration-backup` | Skill | `1.0.0` | `skills/db-migration-backup/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-022 | `wordpress-rest-headless` | Skill | `1.0.0` | `skills/wordpress-rest-headless/SKILL.md` | `ACTIVE` | Aprovado |
-| SKL-023 | pr-audit-gate | Skill | 1.0.0 | skills/pr-audit-gate/SKILL.md | ACTIVE | Aprovado |
-| SKL-024 | security-audit-gate | Skill | 1.0.0 | skills/security-audit-gate/SKILL.md | ACTIVE | Aprovado |
-| SKL-025 | elease-governance | Skill | 1.0.0 | skills/release-governance/SKILL.md | ACTIVE | Aprovado |
-| SKL-026 | oss-import-curation | Skill | 1.0.0 | skills/oss-import-curation/SKILL.md | ACTIVE | Aprovado |
-| SKL-027 | skill-authoring-neexus | Skill | 1.0.0 | skills/skill-authoring-neexus/SKILL.md | ACTIVE | Aprovado |
-| SKL-028 | dashboard-crud-scaffold | Skill | 1.0.0 | skills/dashboard-crud-scaffold/SKILL.md | ACTIVE | Aprovado |
-| SKL-029 | git-worktrees-lanes | Skill | 1.0.0 | skills/git-worktrees-lanes/SKILL.md | ACTIVE | Aprovado |
-| SKL-030 | pi-error-observability | Skill | 1.0.0 | skills/api-error-observability/SKILL.md | ACTIVE | Aprovado |
-| SKL-031 | db-schema-migration-safe | Skill | 1.0.0 | skills/db-schema-migration-safe/SKILL.md | ACTIVE | Aprovado |
-| SKL-032 | rontend-form-table-patterns | Skill | 1.0.0 | skills/frontend-form-table-patterns/SKILL.md | ACTIVE | Aprovado |
+| SKL-023 | `pr-audit-gate` | Skill | `1.0.0` | `skills/pr-audit-gate/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-024 | `security-audit-gate` | Skill | `1.0.0` | `skills/security-audit-gate/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-025 | `release-governance` | Skill | `1.0.0` | `skills/release-governance/SKILL.md` | `ACTIVE` | Aprovado |elease-governance | Skill | 1.0.0 | skills/release-governance/SKILL.md | ACTIVE | Aprovado |
+| SKL-026 | `oss-import-curation` | Skill | `1.0.0` | `skills/oss-import-curation/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-027 | `skill-authoring-neexus` | Skill | `1.0.0` | `skills/skill-authoring-neexus/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-028 | `dashboard-crud-scaffold` | Skill | `1.0.0` | `skills/dashboard-crud-scaffold/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-029 | `git-worktrees-lanes` | Skill | `1.0.0` | `skills/git-worktrees-lanes/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-030 | `api-error-observability` | Skill | `1.0.0` | `skills/api-error-observability/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-031 | `db-schema-migration-safe` | Skill | `1.0.0` | `skills/db-schema-migration-safe/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-032 | `frontend-form-table-patterns` | Skill | `1.0.0` | `skills/frontend-form-table-patterns/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-033 | `nextjs-h1-hardening` | Skill | `1.0.0` | `skills/nextjs-h1-hardening/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-034 | `open-source-bootstrap` | Skill | `1.0.0` | `skills/open-source-bootstrap/SKILL.md` | `ACTIVE` | Aprovado |
