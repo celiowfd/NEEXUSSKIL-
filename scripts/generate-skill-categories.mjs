@@ -5,11 +5,11 @@ const groups = {
   'Backend/API': ['api-', 'webhook', 'background-jobs', 'search-indexing', 'email-transactional', 'file-upload', 'caching-cdn', 'payment-checkout', 'notifications-', 'import-export-csv'],
   'Dados/DB': ['db-', 'supabase', 'migration', 'backup-restore', 'wordpress-rest'],
   'Segurança': ['security', 'secrets', 'rate-limiting', 'prompt-safety', 'headers-csp', 'privacy-lgpd', 'admin-rbac'],
-  'DevOps/Release': ['docker', 'hostinger', 'ci-quality', 'release-', 'incident-runbook', 'dependency-upgrade', 'git-worktrees', 'healthcheck'],
+  'DevOps/Release': ['docker', 'hostinger', 'ci-quality', 'release-', 'incident-runbook', 'dependency-upgrade', 'git-worktrees', 'healthcheck', 'slo-sli-observability'],
   'Qualidade/Testes': ['testing', 'tdd', 'qa-', 'code-review', 'pr-audit', 'debugging', 'tech-debt', 'refactor'],
   'Produto/Processo': ['prd-', 'feature-mvp', 'mvp-', 'product-discovery', 'docs-obsidian', 'open-source-bootstrap', 'oss-import', 'skill-authoring', 'agent-orchestration', 'ai-model', 'analytics-instrumentation', 'content-seo'],
   'Mobile/Integrações': ['android', 'pwa-offline'],
-  'SaaS/Tenant': ['multi-tenant'],
+  'SaaS/Tenant': ['multi-tenant', 'tenant-onboarding-provisioning'],
 };
 function pick(name) {
   const n = name.toLowerCase();

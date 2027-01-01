@@ -12,7 +12,7 @@ Gerado a partir de `catalog.json` (visão de navegação; registry continua can�
 - SKL-051 `error-boundary-ux` — skills/error-boundary-ux/SKILL.md
 - SKL-065 `onboarding-empty-states` — skills/onboarding-empty-states/SKILL.md
 
-## Backend/API (12)
+## Backend/API (13)
 - SKL-015 `api-contract-openapi` — skills/api-contract-openapi/SKILL.md
 - SKL-030 `api-error-observability` — skills/api-error-observability/SKILL.md
 - SKL-040 `webhook-idempotency` — skills/webhook-idempotency/SKILL.md
@@ -25,6 +25,7 @@ Gerado a partir de `catalog.json` (visão de navegação; registry continua can�
 - SKL-061 `payment-checkout-integration` — skills/payment-checkout-integration/SKILL.md
 - SKL-064 `notifications-push-inapp` — skills/notifications-push-inapp/SKILL.md
 - SKL-068 `import-export-csv` — skills/import-export-csv/SKILL.md
+- SKL-070 `api-versioning-deprecation` — skills/api-versioning-deprecation/SKILL.md
 
 ## Dados/DB (5)
 - SKL-021 `db-migration-backup` — skills/db-migration-backup/SKILL.md
@@ -41,7 +42,7 @@ Gerado a partir de `catalog.json` (visão de navegação; registry continua can�
 - SKL-047 `secrets-env-management` — skills/secrets-env-management/SKILL.md
 - SKL-058 `admin-rbac-audit-log` — skills/admin-rbac-audit-log/SKILL.md
 
-## DevOps/Release (9)
+## DevOps/Release (10)
 - SKL-003 `hostinger-first-deploy` — skills/hostinger-first-deploy/SKILL.md
 - SKL-014 `docker-vps-h2` — skills/docker-vps-h2/SKILL.md
 - SKL-025 `release-governance` — skills/release-governance/SKILL.md
@@ -51,6 +52,7 @@ Gerado a partir de `catalog.json` (visão de navegação; registry continua can�
 - SKL-039 `incident-runbook` — skills/incident-runbook/SKILL.md
 - SKL-046 `dependency-upgrade-safe` — skills/dependency-upgrade-safe/SKILL.md
 - SKL-066 `healthcheck-readiness` — skills/healthcheck-readiness/SKILL.md
+- SKL-069 `slo-sli-observability` — skills/slo-sli-observability/SKILL.md
 
 ## Qualidade/Testes (4)
 - SKL-004 `code-review-akita` — skills/code-review-akita/SKILL.md
@@ -70,9 +72,10 @@ Gerado a partir de `catalog.json` (visão de navegação; registry continua can�
 ## Mobile/Integrações (1)
 - SKL-020 `android-java-bridge` — skills/android-java-bridge/SKILL.md
 
-## SaaS/Tenant (2)
+## SaaS/Tenant (3)
 - SKL-001 `multi-tenant-mysql` — skills/multi-tenant-mysql/SKILL.md
 - SKL-060 `multi-tenant-saas` — skills/multi-tenant-saas/SKILL.md
+- SKL-071 `tenant-onboarding-provisioning` — skills/tenant-onboarding-provisioning/SKILL.md
 
 ## Outros (15)
 - SKL-000 `neexus-master` — MASTER-PROMPT.md

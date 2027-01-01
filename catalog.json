@@ -4,8 +4,8 @@
   "generatedAt": "2027-01-01",
   "counts": {
     "agents": 13,
-    "skills": 69,
-    "total": 82
+    "skills": 72,
+    "total": 85
   },
   "agents": [
     {
@@ -745,6 +745,33 @@
       "type": "Skill",
       "version": "1.0.0",
       "path": "skills/import-export-csv/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-069",
+      "name": "slo-sli-observability",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/slo-sli-observability/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-070",
+      "name": "api-versioning-deprecation",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/api-versioning-deprecation/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-071",
+      "name": "tenant-onboarding-provisioning",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/tenant-onboarding-provisioning/SKILL.md",
       "status": "ACTIVE",
       "notes": "Aprovado"
     }

@@ -87,3 +87,6 @@
 | SKL-066 | `healthcheck-readiness` | Skill | `1.0.0` | `skills/healthcheck-readiness/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-067 | `audit-trail-compliance` | Skill | `1.0.0` | `skills/audit-trail-compliance/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-068 | `import-export-csv` | Skill | `1.0.0` | `skills/import-export-csv/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-069 | `slo-sli-observability` | Skill | `1.0.0` | `skills/slo-sli-observability/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-070 | `api-versioning-deprecation` | Skill | `1.0.0` | `skills/api-versioning-deprecation/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-071 | `tenant-onboarding-provisioning` | Skill | `1.0.0` | `skills/tenant-onboarding-provisioning/SKILL.md` | `ACTIVE` | Aprovado |
