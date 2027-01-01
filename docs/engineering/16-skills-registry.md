@@ -76,3 +76,5 @@
 | SKL-055 | `search-indexing` | Skill | `1.0.0` | `skills/search-indexing/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-056 | `pdf-report-export` | Skill | `1.0.0` | `skills/pdf-report-export/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-057 | `background-jobs-queue` | Skill | `1.0.0` | `skills/background-jobs-queue/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-058 | `admin-rbac-audit-log` | Skill | `1.0.0` | `skills/admin-rbac-audit-log/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-059 | `feature-mvp-slice` | Skill | `1.0.0` | `skills/feature-mvp-slice/SKILL.md` | `ACTIVE` | Aprovado |

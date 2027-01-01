@@ -61,3 +61,5 @@ Catálogo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | `SKL-055` | [search-indexing](search-indexing/SKILL.md) | P2 | Busca/indexa??o segura |
 | `SKL-056` | [pdf-report-export](pdf-report-export/SKILL.md) | P2 | Exporta??o PDF/relat?rios |
 | `SKL-057` | [background-jobs-queue](background-jobs-queue/SKILL.md) | P1 | Jobs/filas/retry/idempot?ncia |
+| `SKL-058` | [admin-rbac-audit-log](admin-rbac-audit-log/SKILL.md) | P1 | RBAC admin + audit log |
+| `SKL-059` | [feature-mvp-slice](feature-mvp-slice/SKILL.md) | P1 | MVP vertical por valor |

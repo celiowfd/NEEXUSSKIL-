@@ -26,3 +26,4 @@ Este diretório contém a documentação canônica versionada neste workspace. A
 - [audits/G01-checklist.md](audits/G01-checklist.md) — checklist G01
 - [space/catalog-top10.md](space/catalog-top10.md) — curadoria top 10 OSS (sem importação)
 - [blueprints/base-stack.md](blueprints/base-stack.md) — blueprint base frontend/backend/dashboard
+- [17-skills-catalog-by-category.md](17-skills-catalog-by-category.md) - cat?logo de skills por categoria (navega??o)

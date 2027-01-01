@@ -1,11 +1,11 @@
 {
   "name": "neexus",
   "version": "5.4.1",
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "counts": {
     "agents": 13,
-    "skills": 58,
-    "total": 71
+    "skills": 60,
+    "total": 73
   },
   "agents": [
     {
@@ -646,6 +646,24 @@
       "type": "Skill",
       "version": "1.0.0",
       "path": "skills/background-jobs-queue/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-058",
+      "name": "admin-rbac-audit-log",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/admin-rbac-audit-log/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-059",
+      "name": "feature-mvp-slice",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/feature-mvp-slice/SKILL.md",
       "status": "ACTIVE",
       "notes": "Aprovado"
     }
