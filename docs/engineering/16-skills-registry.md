@@ -78,3 +78,6 @@
 | SKL-057 | `background-jobs-queue` | Skill | `1.0.0` | `skills/background-jobs-queue/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-058 | `admin-rbac-audit-log` | Skill | `1.0.0` | `skills/admin-rbac-audit-log/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-059 | `feature-mvp-slice` | Skill | `1.0.0` | `skills/feature-mvp-slice/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-060 | `multi-tenant-saas` | Skill | `1.0.0` | `skills/multi-tenant-saas/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-061 | `payment-checkout-integration` | Skill | `1.0.0` | `skills/payment-checkout-integration/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-062 | `analytics-instrumentation` | Skill | `1.0.0` | `skills/analytics-instrumentation/SKILL.md` | `ACTIVE` | Aprovado |

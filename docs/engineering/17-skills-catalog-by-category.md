@@ -11,7 +11,7 @@ Gerado a partir de `catalog.json` (vis?o de navega??o; registry continua can?nic
 - SKL-044 `performance-web-vitals` ? skills/performance-web-vitals/SKILL.md
 - SKL-051 `error-boundary-ux` ? skills/error-boundary-ux/SKILL.md
 
-## Backend/API (9)
+## Backend/API (10)
 - SKL-015 `api-contract-openapi` ? skills/api-contract-openapi/SKILL.md
 - SKL-030 `api-error-observability` ? skills/api-error-observability/SKILL.md
 - SKL-040 `webhook-idempotency` ? skills/webhook-idempotency/SKILL.md
@@ -21,6 +21,7 @@ Gerado a partir de `catalog.json` (vis?o de navega??o; registry continua can?nic
 - SKL-053 `email-transactional` ? skills/email-transactional/SKILL.md
 - SKL-055 `search-indexing` ? skills/search-indexing/SKILL.md
 - SKL-057 `background-jobs-queue` ? skills/background-jobs-queue/SKILL.md
+- SKL-061 `payment-checkout-integration` ? skills/payment-checkout-integration/SKILL.md
 
 ## Dados/DB (5)
 - SKL-021 `db-migration-backup` ? skills/db-migration-backup/SKILL.md
@@ -29,12 +30,13 @@ Gerado a partir de `catalog.json` (vis?o de navega??o; registry continua can?nic
 - SKL-037 `supabase-rls-multitenant` ? skills/supabase-rls-multitenant/SKILL.md
 - SKL-045 `backup-restore-drill` ? skills/backup-restore-drill/SKILL.md
 
-## Seguran?a (5)
+## Seguran?a (6)
 - SKL-017 `ai-prompt-safety` ? skills/ai-prompt-safety/SKILL.md
 - SKL-024 `security-audit-gate` ? skills/security-audit-gate/SKILL.md
 - SKL-036 `security-headers-csp` ? skills/security-headers-csp/SKILL.md
 - SKL-042 `data-privacy-lgpd` ? skills/data-privacy-lgpd/SKILL.md
 - SKL-047 `secrets-env-management` ? skills/secrets-env-management/SKILL.md
+- SKL-058 `admin-rbac-audit-log` ? skills/admin-rbac-audit-log/SKILL.md
 
 ## DevOps/Release (8)
 - SKL-003 `hostinger-first-deploy` ? skills/hostinger-first-deploy/SKILL.md
@@ -52,18 +54,23 @@ Gerado a partir de `catalog.json` (vis?o de navega??o; registry continua can?nic
 - SKL-023 `pr-audit-gate` ? skills/pr-audit-gate/SKILL.md
 - SKL-048 `tech-debt-triage` ? skills/tech-debt-triage/SKILL.md
 
-## Produto/Processo (4)
+## Produto/Processo (6)
 - SKL-018 `agent-orchestration-swarm` ? skills/agent-orchestration-swarm/SKILL.md
 - SKL-026 `oss-import-curation` ? skills/oss-import-curation/SKILL.md
 - SKL-027 `skill-authoring-neexus` ? skills/skill-authoring-neexus/SKILL.md
 - SKL-034 `open-source-bootstrap` ? skills/open-source-bootstrap/SKILL.md
+- SKL-059 `feature-mvp-slice` ? skills/feature-mvp-slice/SKILL.md
+- SKL-062 `analytics-instrumentation` ? skills/analytics-instrumentation/SKILL.md
 
 ## Mobile/Integra??es (1)
 - SKL-020 `android-java-bridge` ? skills/android-java-bridge/SKILL.md
 
-## Outros (15)
-- SKL-000 `neexus-master` ? MASTER-PROMPT.md
+## SaaS/Tenant (2)
 - SKL-001 `multi-tenant-mysql` ? skills/multi-tenant-mysql/SKILL.md
+- SKL-060 `multi-tenant-saas` ? skills/multi-tenant-saas/SKILL.md
+
+## Outros (14)
+- SKL-000 `neexus-master` ? MASTER-PROMPT.md
 - SKL-002 `theme-engine-5` ? skills/theme-engine-5/SKILL.md
 - SKL-005 `playwright-e2e-wcag` ? skills/playwright-e2e-wcag/SKILL.md
 - SKL-006 `obsidian-circuit-sync` ? skills/obsidian-circuit-sync/SKILL.md

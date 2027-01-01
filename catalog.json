@@ -4,8 +4,8 @@
   "generatedAt": "2027-01-01",
   "counts": {
     "agents": 13,
-    "skills": 60,
-    "total": 73
+    "skills": 63,
+    "total": 76
   },
   "agents": [
     {
@@ -664,6 +664,33 @@
       "type": "Skill",
       "version": "1.0.0",
       "path": "skills/feature-mvp-slice/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-060",
+      "name": "multi-tenant-saas",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/multi-tenant-saas/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-061",
+      "name": "payment-checkout-integration",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/payment-checkout-integration/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-062",
+      "name": "analytics-instrumentation",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/analytics-instrumentation/SKILL.md",
       "status": "ACTIVE",
       "notes": "Aprovado"
     }

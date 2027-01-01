@@ -63,3 +63,6 @@ Catálogo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | `SKL-057` | [background-jobs-queue](background-jobs-queue/SKILL.md) | P1 | Jobs/filas/retry/idempot?ncia |
 | `SKL-058` | [admin-rbac-audit-log](admin-rbac-audit-log/SKILL.md) | P1 | RBAC admin + audit log |
 | `SKL-059` | [feature-mvp-slice](feature-mvp-slice/SKILL.md) | P1 | MVP vertical por valor |
+| `SKL-060` | [multi-tenant-saas](multi-tenant-saas/SKILL.md) | P1 | Padr?es SaaS multi-tenant |
+| `SKL-061` | [payment-checkout-integration](payment-checkout-integration/SKILL.md) | P1 | Checkout/pagamento/webhook |
+| `SKL-062` | [analytics-instrumentation](analytics-instrumentation/SKILL.md) | P2 | Eventos/analytics com privacidade |
