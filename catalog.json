@@ -4,8 +4,8 @@
   "generatedAt": "2027-01-01",
   "counts": {
     "agents": 13,
-    "skills": 76,
-    "total": 89
+    "skills": 79,
+    "total": 92
   },
   "agents": [
     {
@@ -808,6 +808,33 @@
       "type": "Skill",
       "version": "1.0.0",
       "path": "skills/api-mocking-contract-tests/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-076",
+      "name": "cron-scheduler-safe",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/cron-scheduler-safe/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-077",
+      "name": "billing-subscription-lifecycle",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/billing-subscription-lifecycle/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-078",
+      "name": "media-image-optimization",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/media-image-optimization/SKILL.md",
       "status": "ACTIVE",
       "notes": "Aprovado"
     }

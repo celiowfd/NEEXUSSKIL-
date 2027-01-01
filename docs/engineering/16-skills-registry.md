@@ -94,3 +94,6 @@
 | SKL-073 | `data-migration-etl` | Skill | `1.0.0` | `skills/data-migration-etl/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-074 | `frontend-state-management` | Skill | `1.0.0` | `skills/frontend-state-management/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-075 | `api-mocking-contract-tests` | Skill | `1.0.0` | `skills/api-mocking-contract-tests/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-076 | `cron-scheduler-safe` | Skill | `1.0.0` | `skills/cron-scheduler-safe/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-077 | `billing-subscription-lifecycle` | Skill | `1.0.0` | `skills/billing-subscription-lifecycle/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-078 | `media-image-optimization` | Skill | `1.0.0` | `skills/media-image-optimization/SKILL.md` | `ACTIVE` | Aprovado |
