@@ -4,8 +4,8 @@
   "generatedAt": "2027-01-01",
   "counts": {
     "agents": 13,
-    "skills": 72,
-    "total": 85
+    "skills": 73,
+    "total": 86
   },
   "agents": [
     {
@@ -772,6 +772,15 @@
       "type": "Skill",
       "version": "1.0.0",
       "path": "skills/tenant-onboarding-provisioning/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-072",
+      "name": "secure-session-management",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/secure-session-management/SKILL.md",
       "status": "ACTIVE",
       "notes": "Aprovado"
     }

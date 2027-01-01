@@ -77,7 +77,7 @@ Gerado a partir de `catalog.json` (visão de navegação; registry continua can�
 - SKL-060 `multi-tenant-saas` — skills/multi-tenant-saas/SKILL.md
 - SKL-071 `tenant-onboarding-provisioning` — skills/tenant-onboarding-provisioning/SKILL.md
 
-## Outros (15)
+## Outros (16)
 - SKL-000 `neexus-master` — MASTER-PROMPT.md
 - SKL-002 `theme-engine-5` — skills/theme-engine-5/SKILL.md
 - SKL-005 `playwright-e2e-wcag` — skills/playwright-e2e-wcag/SKILL.md
@@ -93,4 +93,5 @@ Gerado a partir de `catalog.json` (visão de navegação; registry continua can�
 - SKL-054 `i18n-localization` — skills/i18n-localization/SKILL.md
 - SKL-056 `pdf-report-export` — skills/pdf-report-export/SKILL.md
 - SKL-067 `audit-trail-compliance` — skills/audit-trail-compliance/SKILL.md
+- SKL-072 `secure-session-management` — skills/secure-session-management/SKILL.md
 

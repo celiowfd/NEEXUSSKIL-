@@ -75,3 +75,4 @@ Catálogo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | `SKL-069` | [slo-sli-observability](slo-sli-observability/SKILL.md) | P2 | SLO/SLI e alertas |
 | `SKL-070` | [api-versioning-deprecation](api-versioning-deprecation/SKILL.md) | P1 | Versionamento/deprecia??o de API |
 | `SKL-071` | [tenant-onboarding-provisioning](tenant-onboarding-provisioning/SKILL.md) | P1 | Provisionamento de tenant |
+| `SKL-072` | [secure-session-management](secure-session-management/SKILL.md) | P1 | Sess?o/cookies/tokens seguros |

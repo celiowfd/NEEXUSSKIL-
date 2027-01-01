@@ -90,3 +90,4 @@
 | SKL-069 | `slo-sli-observability` | Skill | `1.0.0` | `skills/slo-sli-observability/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-070 | `api-versioning-deprecation` | Skill | `1.0.0` | `skills/api-versioning-deprecation/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-071 | `tenant-onboarding-provisioning` | Skill | `1.0.0` | `skills/tenant-onboarding-provisioning/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-072 | `secure-session-management` | Skill | `1.0.0` | `skills/secure-session-management/SKILL.md` | `ACTIVE` | Aprovado |
