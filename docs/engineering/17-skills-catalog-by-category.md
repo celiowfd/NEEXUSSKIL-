@@ -2,7 +2,7 @@
 
 Gerado a partir de `catalog.json` (vis?o de navega??o; registry continua can?nico).
 
-## Frontend/UI (7)
+## Frontend/UI (8)
 - SKL-008 `ux-states-and-a11y` ? skills/ux-states-and-a11y/SKILL.md
 - SKL-019 `pwa-offline-sync` ? skills/pwa-offline-sync/SKILL.md
 - SKL-028 `dashboard-crud-scaffold` ? skills/dashboard-crud-scaffold/SKILL.md
@@ -10,8 +10,9 @@ Gerado a partir de `catalog.json` (vis?o de navega??o; registry continua can?nic
 - SKL-043 `accessibility-a11y-check` ? skills/accessibility-a11y-check/SKILL.md
 - SKL-044 `performance-web-vitals` ? skills/performance-web-vitals/SKILL.md
 - SKL-051 `error-boundary-ux` ? skills/error-boundary-ux/SKILL.md
+- SKL-065 `onboarding-empty-states` ? skills/onboarding-empty-states/SKILL.md
 
-## Backend/API (10)
+## Backend/API (11)
 - SKL-015 `api-contract-openapi` ? skills/api-contract-openapi/SKILL.md
 - SKL-030 `api-error-observability` ? skills/api-error-observability/SKILL.md
 - SKL-040 `webhook-idempotency` ? skills/webhook-idempotency/SKILL.md
@@ -22,6 +23,7 @@ Gerado a partir de `catalog.json` (vis?o de navega??o; registry continua can?nic
 - SKL-055 `search-indexing` ? skills/search-indexing/SKILL.md
 - SKL-057 `background-jobs-queue` ? skills/background-jobs-queue/SKILL.md
 - SKL-061 `payment-checkout-integration` ? skills/payment-checkout-integration/SKILL.md
+- SKL-064 `notifications-push-inapp` ? skills/notifications-push-inapp/SKILL.md
 
 ## Dados/DB (5)
 - SKL-021 `db-migration-backup` ? skills/db-migration-backup/SKILL.md
@@ -54,13 +56,14 @@ Gerado a partir de `catalog.json` (vis?o de navega??o; registry continua can?nic
 - SKL-023 `pr-audit-gate` ? skills/pr-audit-gate/SKILL.md
 - SKL-048 `tech-debt-triage` ? skills/tech-debt-triage/SKILL.md
 
-## Produto/Processo (6)
+## Produto/Processo (7)
 - SKL-018 `agent-orchestration-swarm` ? skills/agent-orchestration-swarm/SKILL.md
 - SKL-026 `oss-import-curation` ? skills/oss-import-curation/SKILL.md
 - SKL-027 `skill-authoring-neexus` ? skills/skill-authoring-neexus/SKILL.md
 - SKL-034 `open-source-bootstrap` ? skills/open-source-bootstrap/SKILL.md
 - SKL-059 `feature-mvp-slice` ? skills/feature-mvp-slice/SKILL.md
 - SKL-062 `analytics-instrumentation` ? skills/analytics-instrumentation/SKILL.md
+- SKL-063 `content-seo` ? skills/content-seo/SKILL.md
 
 ## Mobile/Integra??es (1)
 - SKL-020 `android-java-bridge` ? skills/android-java-bridge/SKILL.md

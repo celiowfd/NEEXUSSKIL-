@@ -66,3 +66,6 @@ Catálogo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | `SKL-060` | [multi-tenant-saas](multi-tenant-saas/SKILL.md) | P1 | Padr?es SaaS multi-tenant |
 | `SKL-061` | [payment-checkout-integration](payment-checkout-integration/SKILL.md) | P1 | Checkout/pagamento/webhook |
 | `SKL-062` | [analytics-instrumentation](analytics-instrumentation/SKILL.md) | P2 | Eventos/analytics com privacidade |
+| `SKL-063` | [content-seo](content-seo/SKILL.md) | P2 | SEO t?cnico e conte?do |
+| `SKL-064` | [notifications-push-inapp](notifications-push-inapp/SKILL.md) | P2 | Notifica??es push/in-app |
+| `SKL-065` | [onboarding-empty-states](onboarding-empty-states/SKILL.md) | P2 | Onboarding e empty states |

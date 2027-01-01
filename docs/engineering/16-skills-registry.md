@@ -81,3 +81,6 @@
 | SKL-060 | `multi-tenant-saas` | Skill | `1.0.0` | `skills/multi-tenant-saas/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-061 | `payment-checkout-integration` | Skill | `1.0.0` | `skills/payment-checkout-integration/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-062 | `analytics-instrumentation` | Skill | `1.0.0` | `skills/analytics-instrumentation/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-063 | `content-seo` | Skill | `1.0.0` | `skills/content-seo/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-064 | `notifications-push-inapp` | Skill | `1.0.0` | `skills/notifications-push-inapp/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-065 | `onboarding-empty-states` | Skill | `1.0.0` | `skills/onboarding-empty-states/SKILL.md` | `ACTIVE` | Aprovado |

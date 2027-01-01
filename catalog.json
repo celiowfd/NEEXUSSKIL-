@@ -4,8 +4,8 @@
   "generatedAt": "2027-01-01",
   "counts": {
     "agents": 13,
-    "skills": 63,
-    "total": 76
+    "skills": 66,
+    "total": 79
   },
   "agents": [
     {
@@ -691,6 +691,33 @@
       "type": "Skill",
       "version": "1.0.0",
       "path": "skills/analytics-instrumentation/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-063",
+      "name": "content-seo",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/content-seo/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-064",
+      "name": "notifications-push-inapp",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/notifications-push-inapp/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-065",
+      "name": "onboarding-empty-states",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/onboarding-empty-states/SKILL.md",
       "status": "ACTIVE",
       "notes": "Aprovado"
     }
