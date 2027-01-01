@@ -84,3 +84,6 @@
 | SKL-063 | `content-seo` | Skill | `1.0.0` | `skills/content-seo/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-064 | `notifications-push-inapp` | Skill | `1.0.0` | `skills/notifications-push-inapp/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-065 | `onboarding-empty-states` | Skill | `1.0.0` | `skills/onboarding-empty-states/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-066 | `healthcheck-readiness` | Skill | `1.0.0` | `skills/healthcheck-readiness/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-067 | `audit-trail-compliance` | Skill | `1.0.0` | `skills/audit-trail-compliance/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-068 | `import-export-csv` | Skill | `1.0.0` | `skills/import-export-csv/SKILL.md` | `ACTIVE` | Aprovado |

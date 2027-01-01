@@ -4,8 +4,8 @@
   "generatedAt": "2027-01-01",
   "counts": {
     "agents": 13,
-    "skills": 66,
-    "total": 79
+    "skills": 69,
+    "total": 82
   },
   "agents": [
     {
@@ -718,6 +718,33 @@
       "type": "Skill",
       "version": "1.0.0",
       "path": "skills/onboarding-empty-states/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-066",
+      "name": "healthcheck-readiness",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/healthcheck-readiness/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-067",
+      "name": "audit-trail-compliance",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/audit-trail-compliance/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-068",
+      "name": "import-export-csv",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/import-export-csv/SKILL.md",
       "status": "ACTIVE",
       "notes": "Aprovado"
     }

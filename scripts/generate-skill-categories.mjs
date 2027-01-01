@@ -2,10 +2,10 @@ import fs from 'fs';
 const cat = JSON.parse(fs.readFileSync('catalog.json', 'utf8'));
 const groups = {
   'Frontend/UI': ['ui-', 'frontend', 'ux-', 'design-system', 'a11y', 'web-vitals', 'pwa', 'error-boundary', 'form-table', 'dashboard-crud', 'onboarding-empty-states'],
-  'Backend/API': ['api-', 'webhook', 'background-jobs', 'search-indexing', 'email-transactional', 'file-upload', 'caching-cdn', 'payment-checkout', 'notifications-'],
+  'Backend/API': ['api-', 'webhook', 'background-jobs', 'search-indexing', 'email-transactional', 'file-upload', 'caching-cdn', 'payment-checkout', 'notifications-', 'import-export-csv'],
   'Dados/DB': ['db-', 'supabase', 'migration', 'backup-restore', 'wordpress-rest'],
   'Segurança': ['security', 'secrets', 'rate-limiting', 'prompt-safety', 'headers-csp', 'privacy-lgpd', 'admin-rbac'],
-  'DevOps/Release': ['docker', 'hostinger', 'ci-quality', 'release-', 'incident-runbook', 'dependency-upgrade', 'git-worktrees'],
+  'DevOps/Release': ['docker', 'hostinger', 'ci-quality', 'release-', 'incident-runbook', 'dependency-upgrade', 'git-worktrees', 'healthcheck'],
   'Qualidade/Testes': ['testing', 'tdd', 'qa-', 'code-review', 'pr-audit', 'debugging', 'tech-debt', 'refactor'],
   'Produto/Processo': ['prd-', 'feature-mvp', 'mvp-', 'product-discovery', 'docs-obsidian', 'open-source-bootstrap', 'oss-import', 'skill-authoring', 'agent-orchestration', 'ai-model', 'analytics-instrumentation', 'content-seo'],
   'Mobile/Integrações': ['android', 'pwa-offline'],

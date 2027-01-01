@@ -69,3 +69,6 @@ Catálogo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | `SKL-063` | [content-seo](content-seo/SKILL.md) | P2 | SEO t?cnico e conte?do |
 | `SKL-064` | [notifications-push-inapp](notifications-push-inapp/SKILL.md) | P2 | Notifica??es push/in-app |
 | `SKL-065` | [onboarding-empty-states](onboarding-empty-states/SKILL.md) | P2 | Onboarding e empty states |
+| `SKL-066` | [healthcheck-readiness](healthcheck-readiness/SKILL.md) | P1 | Liveness/readiness |
+| `SKL-067` | [audit-trail-compliance](audit-trail-compliance/SKILL.md) | P1 | Trilha de auditoria/compliance |
+| `SKL-068` | [import-export-csv](import-export-csv/SKILL.md) | P2 | Import/export CSV seguro |
