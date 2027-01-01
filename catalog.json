@@ -4,8 +4,8 @@
   "generatedAt": "2027-01-01",
   "counts": {
     "agents": 13,
-    "skills": 73,
-    "total": 86
+    "skills": 76,
+    "total": 89
   },
   "agents": [
     {
@@ -781,6 +781,33 @@
       "type": "Skill",
       "version": "1.0.0",
       "path": "skills/secure-session-management/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-073",
+      "name": "data-migration-etl",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/data-migration-etl/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-074",
+      "name": "frontend-state-management",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/frontend-state-management/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-075",
+      "name": "api-mocking-contract-tests",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/api-mocking-contract-tests/SKILL.md",
       "status": "ACTIVE",
       "notes": "Aprovado"
     }

@@ -91,3 +91,6 @@
 | SKL-070 | `api-versioning-deprecation` | Skill | `1.0.0` | `skills/api-versioning-deprecation/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-071 | `tenant-onboarding-provisioning` | Skill | `1.0.0` | `skills/tenant-onboarding-provisioning/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-072 | `secure-session-management` | Skill | `1.0.0` | `skills/secure-session-management/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-073 | `data-migration-etl` | Skill | `1.0.0` | `skills/data-migration-etl/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-074 | `frontend-state-management` | Skill | `1.0.0` | `skills/frontend-state-management/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-075 | `api-mocking-contract-tests` | Skill | `1.0.0` | `skills/api-mocking-contract-tests/SKILL.md` | `ACTIVE` | Aprovado |

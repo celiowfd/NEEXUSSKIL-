@@ -2,7 +2,7 @@
 
 Gerado a partir de `catalog.json` (visão de navegação; registry continua canônico).
 
-## Frontend/UI (8)
+## Frontend/UI (9)
 - SKL-008 `ux-states-and-a11y` — skills/ux-states-and-a11y/SKILL.md
 - SKL-019 `pwa-offline-sync` — skills/pwa-offline-sync/SKILL.md
 - SKL-028 `dashboard-crud-scaffold` — skills/dashboard-crud-scaffold/SKILL.md
@@ -11,8 +11,9 @@ Gerado a partir de `catalog.json` (visão de navegação; registry continua can�
 - SKL-044 `performance-web-vitals` — skills/performance-web-vitals/SKILL.md
 - SKL-051 `error-boundary-ux` — skills/error-boundary-ux/SKILL.md
 - SKL-065 `onboarding-empty-states` — skills/onboarding-empty-states/SKILL.md
+- SKL-074 `frontend-state-management` — skills/frontend-state-management/SKILL.md
 
-## Backend/API (13)
+## Backend/API (14)
 - SKL-015 `api-contract-openapi` — skills/api-contract-openapi/SKILL.md
 - SKL-030 `api-error-observability` — skills/api-error-observability/SKILL.md
 - SKL-040 `webhook-idempotency` — skills/webhook-idempotency/SKILL.md
@@ -26,13 +27,15 @@ Gerado a partir de `catalog.json` (visão de navegação; registry continua can�
 - SKL-064 `notifications-push-inapp` — skills/notifications-push-inapp/SKILL.md
 - SKL-068 `import-export-csv` — skills/import-export-csv/SKILL.md
 - SKL-070 `api-versioning-deprecation` — skills/api-versioning-deprecation/SKILL.md
+- SKL-075 `api-mocking-contract-tests` — skills/api-mocking-contract-tests/SKILL.md
 
-## Dados/DB (5)
+## Dados/DB (6)
 - SKL-021 `db-migration-backup` — skills/db-migration-backup/SKILL.md
 - SKL-022 `wordpress-rest-headless` — skills/wordpress-rest-headless/SKILL.md
 - SKL-031 `db-schema-migration-safe` — skills/db-schema-migration-safe/SKILL.md
 - SKL-037 `supabase-rls-multitenant` — skills/supabase-rls-multitenant/SKILL.md
 - SKL-045 `backup-restore-drill` — skills/backup-restore-drill/SKILL.md
+- SKL-073 `data-migration-etl` — skills/data-migration-etl/SKILL.md
 
 ## Segurança (6)
 - SKL-017 `ai-prompt-safety` — skills/ai-prompt-safety/SKILL.md

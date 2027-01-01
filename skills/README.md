@@ -76,3 +76,6 @@ Catálogo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | `SKL-070` | [api-versioning-deprecation](api-versioning-deprecation/SKILL.md) | P1 | Versionamento/deprecia??o de API |
 | `SKL-071` | [tenant-onboarding-provisioning](tenant-onboarding-provisioning/SKILL.md) | P1 | Provisionamento de tenant |
 | `SKL-072` | [secure-session-management](secure-session-management/SKILL.md) | P1 | Sess?o/cookies/tokens seguros |
+| `SKL-073` | [data-migration-etl](data-migration-etl/SKILL.md) | P2 | Migra??o/ETL com reconcilia??o |
+| `SKL-074` | [frontend-state-management](frontend-state-management/SKILL.md) | P2 | Estado frontend previs?vel |
+| `SKL-075` | [api-mocking-contract-tests](api-mocking-contract-tests/SKILL.md) | P1 | Mocks e contract tests de API |
