@@ -82,3 +82,6 @@ Catálogo de skills do Neexus (repo de agentes e skills). Skills marcadas como e
 | `SKL-076` | [cron-scheduler-safe](cron-scheduler-safe/SKILL.md) | P2 | Cron/scheduler idempotente |
 | `SKL-077` | [billing-subscription-lifecycle](billing-subscription-lifecycle/SKILL.md) | P1 | Ciclo de assinatura/cobran?a |
 | `SKL-078` | [media-image-optimization](media-image-optimization/SKILL.md) | P2 | Otimiza??o de imagens/m?dia |
+| `SKL-079` | [dns-domain-ssl](dns-domain-ssl/SKILL.md) | P2 | DNS/dom?nio/TLS |
+| `SKL-080` | [load-testing-capacity](load-testing-capacity/SKILL.md) | P2 | Carga/capacidade |
+| `SKL-081` | [content-moderation-workflow](content-moderation-workflow/SKILL.md) | P2 | Modera??o de conte?do |

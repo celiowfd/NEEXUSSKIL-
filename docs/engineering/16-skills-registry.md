@@ -97,3 +97,6 @@
 | SKL-076 | `cron-scheduler-safe` | Skill | `1.0.0` | `skills/cron-scheduler-safe/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-077 | `billing-subscription-lifecycle` | Skill | `1.0.0` | `skills/billing-subscription-lifecycle/SKILL.md` | `ACTIVE` | Aprovado |
 | SKL-078 | `media-image-optimization` | Skill | `1.0.0` | `skills/media-image-optimization/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-079 | `dns-domain-ssl` | Skill | `1.0.0` | `skills/dns-domain-ssl/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-080 | `load-testing-capacity` | Skill | `1.0.0` | `skills/load-testing-capacity/SKILL.md` | `ACTIVE` | Aprovado |
+| SKL-081 | `content-moderation-workflow` | Skill | `1.0.0` | `skills/content-moderation-workflow/SKILL.md` | `ACTIVE` | Aprovado |

@@ -48,7 +48,7 @@ Gerado a partir de `catalog.json` (visão de navegação; registry continua can�
 - SKL-047 `secrets-env-management` — skills/secrets-env-management/SKILL.md
 - SKL-058 `admin-rbac-audit-log` — skills/admin-rbac-audit-log/SKILL.md
 
-## DevOps/Release (11)
+## DevOps/Release (12)
 - SKL-003 `hostinger-first-deploy` — skills/hostinger-first-deploy/SKILL.md
 - SKL-014 `docker-vps-h2` — skills/docker-vps-h2/SKILL.md
 - SKL-025 `release-governance` — skills/release-governance/SKILL.md
@@ -60,14 +60,16 @@ Gerado a partir de `catalog.json` (visão de navegação; registry continua can�
 - SKL-066 `healthcheck-readiness` — skills/healthcheck-readiness/SKILL.md
 - SKL-069 `slo-sli-observability` — skills/slo-sli-observability/SKILL.md
 - SKL-076 `cron-scheduler-safe` — skills/cron-scheduler-safe/SKILL.md
+- SKL-079 `dns-domain-ssl` — skills/dns-domain-ssl/SKILL.md
 
-## Qualidade/Testes (4)
+## Qualidade/Testes (5)
 - SKL-004 `code-review-akita` — skills/code-review-akita/SKILL.md
 - SKL-016 `tdd-red-green-refactor` — skills/tdd-red-green-refactor/SKILL.md
 - SKL-023 `pr-audit-gate` — skills/pr-audit-gate/SKILL.md
 - SKL-048 `tech-debt-triage` — skills/tech-debt-triage/SKILL.md
+- SKL-080 `load-testing-capacity` — skills/load-testing-capacity/SKILL.md
 
-## Produto/Processo (7)
+## Produto/Processo (8)
 - SKL-018 `agent-orchestration-swarm` — skills/agent-orchestration-swarm/SKILL.md
 - SKL-026 `oss-import-curation` — skills/oss-import-curation/SKILL.md
 - SKL-027 `skill-authoring-neexus` — skills/skill-authoring-neexus/SKILL.md
@@ -75,6 +77,7 @@ Gerado a partir de `catalog.json` (visão de navegação; registry continua can�
 - SKL-059 `feature-mvp-slice` — skills/feature-mvp-slice/SKILL.md
 - SKL-062 `analytics-instrumentation` — skills/analytics-instrumentation/SKILL.md
 - SKL-063 `content-seo` — skills/content-seo/SKILL.md
+- SKL-081 `content-moderation-workflow` — skills/content-moderation-workflow/SKILL.md
 
 ## Mobile/Integrações (1)
 - SKL-020 `android-java-bridge` — skills/android-java-bridge/SKILL.md

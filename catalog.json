@@ -1,11 +1,11 @@
 {
   "name": "neexus",
   "version": "5.4.1",
-  "generatedAt": "2027-01-01",
+  "generatedAt": "2027-01-02",
   "counts": {
     "agents": 13,
-    "skills": 79,
-    "total": 92
+    "skills": 82,
+    "total": 95
   },
   "agents": [
     {
@@ -835,6 +835,33 @@
       "type": "Skill",
       "version": "1.0.0",
       "path": "skills/media-image-optimization/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-079",
+      "name": "dns-domain-ssl",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/dns-domain-ssl/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-080",
+      "name": "load-testing-capacity",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/load-testing-capacity/SKILL.md",
+      "status": "ACTIVE",
+      "notes": "Aprovado"
+    },
+    {
+      "id": "SKL-081",
+      "name": "content-moderation-workflow",
+      "type": "Skill",
+      "version": "1.0.0",
+      "path": "skills/content-moderation-workflow/SKILL.md",
       "status": "ACTIVE",
       "notes": "Aprovado"
     }
